@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated": "2026-12-26T09:51:15.633374+09:00",
+  "updated": "2026-12-26T13:15:08.286238+09:00",
   "venues": [
     {
       "name": "水沢",
@@ -11,8 +11,8 @@
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 10.4,
               "weight": 463,
               "weightDiff": -1,
               "pos": null,
@@ -23,8 +23,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 80.9,
               "weight": 466,
               "weightDiff": 3,
               "pos": null,
@@ -35,11 +35,11 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 8.9,
               "weight": 406,
               "weightDiff": 2,
-              "pos": null,
+              "pos": 3,
               "jockey": "村上忍",
               "sire": "スワーヴリチャード",
               "broodmareSire": "キングズベスト",
@@ -47,11 +47,11 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 2.8,
               "weight": 445,
               "weightDiff": 8,
-              "pos": null,
+              "pos": 2,
               "jockey": "岩本怜",
               "sire": "イスラボニータ",
               "broodmareSire": "Pivotal",
@@ -59,8 +59,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 9.0,
               "weight": 418,
               "weightDiff": 1,
               "pos": null,
@@ -71,8 +71,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 6.4,
               "weight": 426,
               "weightDiff": 4,
               "pos": null,
@@ -84,10 +84,10 @@
             {
               "hn": 7,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 2.7,
               "weight": 400,
               "weightDiff": 3,
-              "pos": null,
+              "pos": 1,
               "jockey": "齋藤友",
               "sire": "シルバーステート",
               "broodmareSire": "キンシャサノキセキ",
@@ -95,20 +95,20 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 53.6,
               "weight": 440,
               "weightDiff": -2,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "53.6",
               "sire": "カレンブラックヒル",
               "broodmareSire": "スズカマンボ",
               "trainer": "菅原右"
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 53.1,
               "weight": 426,
               "weightDiff": 1,
               "pos": null,
@@ -119,12 +119,12 @@
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 67.8,
               "weight": 411,
               "weightDiff": -3,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "67.8",
               "sire": "オールブラッシュ",
               "broodmareSire": "ファンタスティックライト",
               "trainer": "永田幸"
@@ -133,17 +133,47 @@
           "track": "不良",
           "distance": 850,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "270円",
+                "payout": 1
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "100円",
+                "payout": 2
+              },
+              {
+                "horses": "100円",
+                "payout": 1
+              },
+              {
+                "horses": "190円",
+                "payout": 5
+              },
+              {
+                "horses": "450円",
+                "payout": 1
+              },
+              {
+                "horses": "400円",
+                "payout": 1
+              }
+            ]
+          }
         },
         {
           "raceNo": 2,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 22.1,
+              "weight": 515,
+              "weightDiff": 1,
               "pos": null,
               "jockey": "齋藤友",
               "sire": "タリスマニック",
@@ -152,9 +182,9 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
+              "pop": 3,
+              "odds": 5.3,
+              "weight": 414,
               "weightDiff": null,
               "pos": null,
               "jockey": "塚本涼",
@@ -164,9 +194,9 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
+              "pop": 7,
+              "odds": 27.1,
+              "weight": 538,
               "weightDiff": null,
               "pos": null,
               "jockey": "小林凌",
@@ -176,9 +206,9 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
+              "pop": 9,
+              "odds": 167.0,
+              "weight": 455,
               "weightDiff": null,
               "pos": null,
               "jockey": "阿部英",
@@ -201,10 +231,10 @@
             {
               "hn": 6,
               "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "odds": 1.9,
+              "weight": 474,
+              "weightDiff": 6,
+              "pos": 2,
               "jockey": "菅原辰",
               "sire": "ファインニードル",
               "broodmareSire": "ネオユニヴァース",
@@ -212,10 +242,10 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 18.8,
+              "weight": 416,
+              "weightDiff": -10,
               "pos": null,
               "jockey": "岩本怜",
               "sire": "サンダースノー",
@@ -224,23 +254,23 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 102.7,
+              "weight": 474,
+              "weightDiff": -2,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "102.7",
               "sire": "ミッキーアイル",
               "broodmareSire": "キングズベスト",
               "trainer": "千博次"
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 2,
+              "odds": 2.8,
+              "weight": 437,
+              "weightDiff": 1,
+              "pos": 1,
               "jockey": "高橋悠",
               "sire": "ヴァンゴッホ",
               "broodmareSire": "ディープインパクト",
@@ -248,12 +278,12 @@
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "0.0",
+              "pop": 5,
+              "odds": 20.8,
+              "weight": 454,
+              "weightDiff": 6,
+              "pos": 3,
+              "jockey": "20.8",
               "sire": "ハービンジャー",
               "broodmareSire": "ブライアンズタイム",
               "trainer": "佐藤雅"
@@ -262,17 +292,47 @@
           "track": "不良",
           "distance": 850,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "280円",
+                "payout": 2
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "110円",
+                "payout": 1
+              },
+              {
+                "horses": "120円",
+                "payout": 2
+              },
+              {
+                "horses": "260円",
+                "payout": 6
+              },
+              {
+                "horses": "220円",
+                "payout": 1
+              },
+              {
+                "horses": "210円",
+                "payout": 1
+              }
+            ]
+          }
         },
         {
           "raceNo": 3,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 11,
+              "odds": 180.3,
+              "weight": 512,
+              "weightDiff": -2,
               "pos": null,
               "jockey": "南郷家",
               "sire": "ラニ",
@@ -281,10 +341,10 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 39.4,
+              "weight": 437,
+              "weightDiff": 2,
               "pos": null,
               "jockey": "齋藤友",
               "sire": "サートゥルナーリア",
@@ -293,10 +353,10 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 41.0,
+              "weight": 569,
+              "weightDiff": -4,
               "pos": null,
               "jockey": "阿部英",
               "sire": "コパノリッキー",
@@ -305,10 +365,10 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 155.4,
+              "weight": 473,
+              "weightDiff": 5,
               "pos": null,
               "jockey": "岩本怜",
               "sire": "ビーチパトロール",
@@ -317,10 +377,10 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 30.4,
+              "weight": 475,
+              "weightDiff": -8,
               "pos": null,
               "jockey": "高橋悠",
               "sire": "サトノクラウン",
@@ -329,11 +389,11 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 2,
+              "odds": 2.6,
+              "weight": 542,
+              "weightDiff": -6,
+              "pos": 2,
               "jockey": "小林凌",
               "sire": "ジョーカプチーノ",
               "broodmareSire": "ボストンハーバー",
@@ -342,21 +402,21 @@
             {
               "hn": 7,
               "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "0.0",
+              "odds": 1.4,
+              "weight": 481,
+              "weightDiff": 9,
+              "pos": 1,
+              "jockey": "1.4",
               "sire": "Unified",
               "broodmareSire": "Heatseeker",
               "trainer": "橘友和"
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 118.7,
+              "weight": 490,
+              "weightDiff": 7,
               "pos": null,
               "jockey": "鈴木祐",
               "sire": "フェノーメノ",
@@ -365,22 +425,22 @@
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 3,
+              "odds": 20.1,
+              "weight": 401,
+              "weightDiff": -2,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "20.1",
               "sire": "ミスターメロディ",
               "broodmareSire": "トーセンホマレボシ",
               "trainer": "陶文峰"
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 137.5,
+              "weight": 476,
+              "weightDiff": 2,
               "pos": null,
               "jockey": "佐々志",
               "sire": "オールブラッシュ",
@@ -389,12 +449,12 @@
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "0.0",
+              "pop": 6,
+              "odds": 39.8,
+              "weight": 421,
+              "weightDiff": -1,
+              "pos": 3,
+              "jockey": "39.8",
               "sire": "ダノンスマッシュ",
               "broodmareSire": "ネオユニヴァース",
               "trainer": "伊藤忍"
@@ -403,18 +463,48 @@
           "track": "不良",
           "distance": 1300,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "140円",
+                "payout": 1
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "100円",
+                "payout": 1
+              },
+              {
+                "horses": "100円",
+                "payout": 2
+              },
+              {
+                "horses": "190円",
+                "payout": 4
+              },
+              {
+                "horses": "110円",
+                "payout": 1
+              },
+              {
+                "horses": "130円",
+                "payout": 1
+              }
+            ]
+          }
         },
         {
           "raceNo": 4,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 3,
+              "odds": 5.0,
+              "weight": 492,
+              "weightDiff": -6,
+              "pos": 2,
               "jockey": "小林凌",
               "sire": "ノーブルミッション",
               "broodmareSire": "キンシャサノキセキ",
@@ -422,10 +512,10 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 18.2,
+              "weight": 565,
+              "weightDiff": -1,
               "pos": null,
               "jockey": "高橋悠",
               "sire": "ロゴタイプ",
@@ -435,10 +525,10 @@
             {
               "hn": 3,
               "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "odds": 2.6,
+              "weight": 424,
+              "weightDiff": 2,
+              "pos": 3,
               "jockey": "齋藤友",
               "sire": "マインドユアビスケッツ",
               "broodmareSire": "ディープインパクト",
@@ -446,10 +536,10 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 35.6,
+              "weight": 422,
+              "weightDiff": -8,
               "pos": null,
               "jockey": "塚本涼",
               "sire": "ドゥラメンテ",
@@ -458,10 +548,10 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 11,
+              "odds": 356.8,
+              "weight": 465,
+              "weightDiff": 7,
               "pos": null,
               "jockey": "阿部英",
               "sire": "ブルドッグボス",
@@ -470,9 +560,9 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
+              "pop": 9,
+              "odds": 75.9,
+              "weight": 473,
               "weightDiff": null,
               "pos": null,
               "jockey": "鈴木祐",
@@ -482,23 +572,23 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 16.7,
+              "weight": 468,
+              "weightDiff": 3,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "16.7",
               "sire": "ダノンバラード",
               "broodmareSire": "ロージズインメイ",
               "trainer": "及川裕"
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 2,
+              "odds": 3.9,
+              "weight": 489,
+              "weightDiff": 6,
+              "pos": 1,
               "jockey": "山本政",
               "sire": "クリソベリル",
               "broodmareSire": "Cairo Prince",
@@ -506,22 +596,22 @@
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 5.4,
+              "weight": 402,
+              "weightDiff": 1,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "5.4",
               "sire": "スワーヴリチャード",
               "broodmareSire": "Macho Uno",
               "trainer": "畠山信"
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 217.2,
+              "weight": 398,
+              "weightDiff": -3,
               "pos": null,
               "jockey": "坂井瑛",
               "sire": "サトノダイヤモンド",
@@ -530,12 +620,12 @@
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 12.3,
+              "weight": 459,
+              "weightDiff": 4,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "12.3",
               "sire": "サンダースノー",
               "broodmareSire": "Bertolini",
               "trainer": "瀬戸幸"
@@ -544,18 +634,48 @@
           "track": "不良",
           "distance": 1300,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "390円",
+                "payout": 2
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "110円",
+                "payout": 1
+              },
+              {
+                "horses": "140円",
+                "payout": 3
+              },
+              {
+                "horses": "120円",
+                "payout": 2
+              },
+              {
+                "horses": "440円",
+                "payout": 2
+              },
+              {
+                "horses": "670円",
+                "payout": 2
+              }
+            ]
+          }
         },
         {
           "raceNo": 5,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 3,
+              "odds": 10.5,
+              "weight": 395,
+              "weightDiff": -7,
+              "pos": 3,
               "jockey": "鈴木祐",
               "sire": "ワールドプレミア",
               "broodmareSire": "ダノンシャンティ",
@@ -563,10 +683,10 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 13.6,
+              "weight": 475,
+              "weightDiff": 6,
               "pos": null,
               "jockey": "齋藤友",
               "sire": "ゴールドドリーム",
@@ -575,10 +695,10 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 37.2,
+              "weight": 418,
+              "weightDiff": -3,
               "pos": null,
               "jockey": "小林凌",
               "sire": "ヘンリーバローズ",
@@ -587,11 +707,11 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 11,
+              "odds": 51.1,
+              "weight": 465,
+              "weightDiff": 4,
+              "pos": 2,
               "jockey": "坂井瑛",
               "sire": "アニマルキングダム",
               "broodmareSire": "キッケンクリス",
@@ -599,10 +719,10 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 26.2,
+              "weight": 460,
+              "weightDiff": -6,
               "pos": null,
               "jockey": "菅原辰",
               "sire": "デクラレーションオブウォー",
@@ -612,9 +732,9 @@
             {
               "hn": 6,
               "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 1.6,
+              "weight": 468,
+              "weightDiff": -5,
               "pos": null,
               "jockey": "阿部英",
               "sire": "ベストウォーリア",
@@ -623,22 +743,22 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "0.0",
+              "pop": 2,
+              "odds": 4.2,
+              "weight": 426,
+              "weightDiff": -5,
+              "pos": 1,
+              "jockey": "4.2",
               "sire": "モーリス",
               "broodmareSire": "キングカメハメハ",
               "trainer": "永田幸"
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 46.7,
+              "weight": 492,
+              "weightDiff": -6,
               "pos": null,
               "jockey": "塚本涼",
               "sire": "モンテロッソ",
@@ -647,22 +767,22 @@
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 49.4,
+              "weight": 439,
+              "weightDiff": -3,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "49.4",
               "sire": "フィエールマン",
               "broodmareSire": "Kingman",
               "trainer": "工藤裕"
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 13.1,
+              "weight": 437,
+              "weightDiff": 2,
               "pos": null,
               "jockey": "村上忍",
               "sire": "サトノクラウン",
@@ -671,12 +791,12 @@
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 24.8,
+              "weight": 460,
+              "weightDiff": 5,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "24.8",
               "sire": "エピファネイア",
               "broodmareSire": "ヴィクトワールピサ",
               "trainer": "瀬戸幸"
@@ -685,17 +805,47 @@
           "track": "不良",
           "distance": 1300,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "420円",
+                "payout": 2
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "170円",
+                "payout": 2
+              },
+              {
+                "horses": "510円",
+                "payout": 7
+              },
+              {
+                "horses": "510円",
+                "payout": 6
+              },
+              {
+                "horses": "2,830円",
+                "payout": 8
+              },
+              {
+                "horses": "10,220円",
+                "payout": 20
+              }
+            ]
+          }
         },
         {
           "raceNo": 6,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 14.9,
+              "weight": 373,
+              "weightDiff": -3,
               "pos": null,
               "jockey": "関本玲",
               "sire": "フリオーソ",
@@ -704,10 +854,10 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 20.3,
+              "weight": 426,
+              "weightDiff": -6,
               "pos": null,
               "jockey": "小林凌",
               "sire": "ラブリーデイ",
@@ -716,10 +866,10 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 3,
+              "odds": 4.1,
+              "weight": 419,
+              "weightDiff": -4,
               "pos": null,
               "jockey": "村上忍",
               "sire": "ステルヴィオ",
@@ -728,10 +878,10 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 17.7,
+              "weight": 415,
+              "weightDiff": -2,
               "pos": null,
               "jockey": "佐々志",
               "sire": "コパノリッキー",
@@ -740,10 +890,10 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 52.0,
+              "weight": 465,
+              "weightDiff": -8,
               "pos": null,
               "jockey": "坂井瑛",
               "sire": "モーニン",
@@ -752,10 +902,10 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 7.3,
+              "weight": 455,
+              "weightDiff": -1,
               "pos": null,
               "jockey": "鈴木祐",
               "sire": "マテラスカイ",
@@ -764,10 +914,10 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 23.0,
+              "weight": 458,
+              "weightDiff": -3,
               "pos": null,
               "jockey": "山本政",
               "sire": "カレンブラックヒル",
@@ -776,12 +926,12 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 21.2,
+              "weight": 498,
+              "weightDiff": -7,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "21.2",
               "sire": "ステルヴィオ",
               "broodmareSire": "ステイゴールド",
               "trainer": "三野通"
@@ -789,8 +939,8 @@
             {
               "hn": 9,
               "pop": 1,
-              "odds": 0.0,
-              "weight": null,
+              "odds": 2.9,
+              "weight": 434,
               "weightDiff": null,
               "pos": null,
               "jockey": "菅原辰",
@@ -800,12 +950,12 @@
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 2,
+              "odds": 3.8,
+              "weight": 430,
+              "weightDiff": -6,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "3.8",
               "sire": "ノヴェリスト",
               "broodmareSire": "ハービンジャー",
               "trainer": "工藤裕"
@@ -814,15 +964,15 @@
           "track": "不良",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 7,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 25.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -833,8 +983,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 27.5,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -845,8 +995,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 15.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -857,8 +1007,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 9.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -869,8 +1019,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 16.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -881,8 +1031,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 36.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -893,20 +1043,20 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 10.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "10.6",
               "sire": "モーニン",
               "broodmareSire": "アグネスデジタル",
               "trainer": "飯田弘"
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 12.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -917,12 +1067,12 @@
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 36.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "36.7",
               "sire": "タイセイレジェンド",
               "broodmareSire": "ヘニーヒューズ",
               "trainer": "佐藤雅"
@@ -930,7 +1080,7 @@
             {
               "hn": 10,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 1.5,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -941,12 +1091,12 @@
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 20.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "20.4",
               "sire": "デクラレーションオブウォー",
               "broodmareSire": "キングカメハメハ",
               "trainer": "伊藤忍"
@@ -955,7 +1105,7 @@
           "track": "不良",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 8,
@@ -963,7 +1113,7 @@
             {
               "hn": 1,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 2.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -974,8 +1124,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 40.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -986,8 +1136,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 9.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -998,8 +1148,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 8.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1010,8 +1160,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 3.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1022,8 +1172,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 40.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1034,8 +1184,8 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 7.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1046,20 +1196,20 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 11.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "11.7",
               "sire": "サクラオリオン",
               "broodmareSire": "サクラプレジデント",
               "trainer": "板垣吉"
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 33.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1070,12 +1220,12 @@
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 13.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "13.3",
               "sire": "バゴ",
               "broodmareSire": "オンファイア",
               "trainer": "千葉幸"
@@ -1084,15 +1234,15 @@
           "track": "不良",
           "distance": 850,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 9,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 13.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1104,7 +1254,7 @@
             {
               "hn": 2,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 3.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1115,8 +1265,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 21.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1127,8 +1277,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 11,
+              "odds": 33.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1139,8 +1289,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 18.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1151,8 +1301,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 7.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1163,20 +1313,20 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 23.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "23.6",
               "sire": "マジェスティックウォリアー",
               "broodmareSire": "ゴールドアリュール",
               "trainer": "及川良"
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 9.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1187,20 +1337,20 @@
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 6.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "6.0",
               "sire": "キンシャサノキセキ",
               "broodmareSire": "Milt's Overture",
               "trainer": "酒井仁"
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 4.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1211,12 +1361,12 @@
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 21.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "21.4",
               "sire": "ミッキーアイル",
               "broodmareSire": "ゼンノロブロイ",
               "trainer": "新田守"
@@ -1225,15 +1375,15 @@
           "track": "不良",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 10,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 20.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1244,8 +1394,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 3.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1256,8 +1406,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 29.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1268,8 +1418,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 15.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1280,8 +1430,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 8.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1293,7 +1443,7 @@
             {
               "hn": 6,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 2.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1304,20 +1454,20 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 9.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "9.2",
               "sire": "ゴールドアクター",
               "broodmareSire": "ネオユニヴァース",
               "trainer": "飯田弘"
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 11.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1328,20 +1478,20 @@
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 20.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "20.4",
               "sire": "ラニ",
               "broodmareSire": "フジキセキ",
               "trainer": "板垣吉"
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 29.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1352,12 +1502,12 @@
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 25.5,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "25.5",
               "sire": "ダノンバラード",
               "broodmareSire": "キングカメハメハ",
               "trainer": "瀬戸幸"
@@ -1366,15 +1516,15 @@
           "track": "不良",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 11,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 6.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1386,7 +1536,7 @@
             {
               "hn": 2,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 3.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1397,8 +1547,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 11,
+              "odds": 45.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1409,8 +1559,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 14.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1421,8 +1571,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 20.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1433,8 +1583,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 8.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1445,20 +1595,20 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 9.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "9.8",
               "sire": "エイシンフラッシュ",
               "broodmareSire": "キャプテンスティーヴ",
               "trainer": "菅原学"
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 5.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1469,20 +1619,20 @@
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 13.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "13.3",
               "sire": "ジョーカプチーノ",
               "broodmareSire": "ブライアンズタイム",
               "trainer": "畠山信"
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 28.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1493,12 +1643,12 @@
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 5.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "5.6",
               "sire": "キセキ",
               "broodmareSire": "トーセンホマレボシ",
               "trainer": "伊藤忍"
@@ -1507,15 +1657,15 @@
           "track": "不良",
           "distance": 1600,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 12,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 6.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1526,8 +1676,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 11.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1538,8 +1688,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 19.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1550,8 +1700,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 25.5,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1562,8 +1712,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 17.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1574,20 +1724,20 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 8.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "8.3",
               "sire": "サトノアラジン",
               "broodmareSire": "First Samurai",
               "trainer": "菅原勲"
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 12.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1598,20 +1748,20 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 9.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "9.4",
               "sire": "エピカリス",
               "broodmareSire": "モンテロッソ",
               "trainer": "永田幸"
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 5.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1622,20 +1772,20 @@
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 11,
+              "odds": 27.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "27.1",
               "sire": "アドマイヤムーン",
               "broodmareSire": "Intello",
               "trainer": "酒井仁"
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 12,
+              "odds": 33.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1647,11 +1797,11 @@
             {
               "hn": 12,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 3.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "3.0",
               "sire": "ゴールドアクター",
               "broodmareSire": "ハービンジャー",
               "trainer": "石川栄"
@@ -1660,7 +1810,7 @@
           "track": "不良",
           "distance": 1600,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         }
       ]
     },
@@ -1673,8 +1823,8 @@
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 24.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1685,8 +1835,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 24.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1697,8 +1847,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 11,
+              "odds": 69.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1709,8 +1859,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 6.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1721,8 +1871,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 40.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1733,20 +1883,20 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 15.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "15.2",
               "sire": "ジャスタウェイ",
               "broodmareSire": "タートルボウル",
               "trainer": "西川敏"
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 5.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1757,20 +1907,20 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 12,
+              "odds": 81.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "81.4",
               "sire": "キセキ",
               "broodmareSire": "アグネスタキオン",
               "trainer": "細川忠"
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 5.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1782,19 +1932,19 @@
             {
               "hn": 10,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 3.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "3.3",
               "sire": "ブリックスアンドモルタル",
               "broodmareSire": "ハーツクライ",
               "trainer": "田中守"
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 5.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1805,12 +1955,12 @@
             },
             {
               "hn": 12,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 14.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "14.8",
               "sire": "リアルスティール",
               "broodmareSire": "タニノギムレット",
               "trainer": "雑賀正"
@@ -1820,15 +1970,15 @@
           "weather": "晴",
           "distance": 1300,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 2,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 13.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1839,8 +1989,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 142.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1851,8 +2001,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 189.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1863,8 +2013,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 21.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1875,8 +2025,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 56.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1887,8 +2037,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 142.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1899,8 +2049,8 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 56.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1912,7 +2062,7 @@
             {
               "hn": 8,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 1.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1923,12 +2073,12 @@
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 15.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "15.8",
               "sire": "ダノンバラード",
               "broodmareSire": "ヴィクトワールピサ",
               "trainer": "別府真"
@@ -1938,15 +2088,15 @@
           "weather": "晴",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 3,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 6.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1957,8 +2107,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 17.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1969,8 +2119,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 44.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1981,8 +2131,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 14.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -1993,8 +2143,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 89.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2005,8 +2155,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 22.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2018,7 +2168,7 @@
             {
               "hn": 7,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 2.5,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2029,20 +2179,20 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 5.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "5.6",
               "sire": "ワールドエース",
               "broodmareSire": "エンパイアメーカー",
               "trainer": "佐原秀"
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 3.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2053,12 +2203,12 @@
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 14.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "14.9",
               "sire": "デクラレーションオブウォー",
               "broodmareSire": "キングカメハメハ",
               "trainer": "川野勇"
@@ -2068,15 +2218,15 @@
           "weather": "晴",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 4,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 17.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2087,8 +2237,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 35.5,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2099,8 +2249,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 43.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2111,8 +2261,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 48.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2123,8 +2273,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 78.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2136,7 +2286,7 @@
             {
               "hn": 6,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 1.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2147,8 +2297,8 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 16.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2159,8 +2309,8 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 15.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2171,12 +2321,12 @@
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 24.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "24.4",
               "sire": "ホッコータルマエ",
               "broodmareSire": "ケイムホーム",
               "trainer": "西川敏"
@@ -2186,15 +2336,15 @@
           "weather": "晴",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 5,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 6.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2205,8 +2355,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 5.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2217,8 +2367,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 4.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2229,8 +2379,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 24.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2241,8 +2391,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 13.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2253,20 +2403,20 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 40.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "40.3",
               "sire": "マテラスカイ",
               "broodmareSire": "ダノンシャンティ",
               "trainer": "田中守"
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 12,
+              "odds": 90.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2277,12 +2427,12 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 13.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "13.7",
               "sire": "モジアナフレイバー",
               "broodmareSire": "トワイニング",
               "trainer": "雑賀正"
@@ -2290,7 +2440,7 @@
             {
               "hn": 9,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 4.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2301,20 +2451,20 @@
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 5.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "5.1",
               "sire": "モズアスコット",
               "broodmareSire": "ブライアンズタイム",
               "trainer": "田中譲"
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 11,
+              "odds": 72.5,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2325,12 +2475,12 @@
             },
             {
               "hn": 12,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 51.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "51.8",
               "sire": "サトノクラウン",
               "broodmareSire": "ハーツクライ",
               "trainer": "那俄哲"
@@ -2340,15 +2490,15 @@
           "weather": "晴",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 6,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 40.5,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2359,8 +2509,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 7.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2371,8 +2521,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 40.5,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2383,8 +2533,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 121.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2395,8 +2545,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 20.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2407,8 +2557,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 30.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2420,7 +2570,7 @@
             {
               "hn": 7,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 1.5,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2431,20 +2581,20 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 5.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "5.2",
               "sire": "ダノンレジェンド",
               "broodmareSire": "ダイワメジャー",
               "trainer": "西川敏"
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 60.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2455,12 +2605,12 @@
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 8.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "8.1",
               "sire": "Oscar Performance",
               "broodmareSire": "Dynaformer",
               "trainer": "打越勇"
@@ -2470,15 +2620,15 @@
           "weather": "晴",
           "distance": 1300,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 7,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 25.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2489,8 +2639,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 9.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2501,8 +2651,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 51.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2513,8 +2663,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 51.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2525,8 +2675,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 9.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2537,8 +2687,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 2.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2549,8 +2699,8 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 76.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2562,7 +2712,7 @@
             {
               "hn": 8,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 1.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2573,12 +2723,12 @@
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 76.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "76.8",
               "sire": "ワールドエース",
               "broodmareSire": "キングカメハメハ",
               "trainer": "平和人"
@@ -2588,7 +2738,7 @@
           "weather": "晴",
           "distance": 1300,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 8,
@@ -2596,7 +2746,7 @@
             {
               "hn": 1,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 2.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2607,7 +2757,7 @@
             },
             {
               "hn": 2,
-              "pop": 1,
+              "pop": 11,
               "odds": 0.0,
               "weight": null,
               "weightDiff": null,
@@ -2619,8 +2769,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 3.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2631,8 +2781,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 22.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2643,8 +2793,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 22.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2655,8 +2805,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 4.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2667,20 +2817,20 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 68.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "68.8",
               "sire": "ベストウォーリア",
               "broodmareSire": "サウスヴィグラス",
               "trainer": "西川敏"
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 22.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2691,20 +2841,20 @@
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 17.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "17.2",
               "sire": "ディスクリートキャット",
               "broodmareSire": "パイロ",
               "trainer": "工藤真"
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 17.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2715,12 +2865,12 @@
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 6.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "6.8",
               "sire": "シュヴァルグラン",
               "broodmareSire": "Stormy Atlantic",
               "trainer": "別府真"
@@ -2730,14 +2880,14 @@
           "weather": "晴",
           "distance": 1300,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 9,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
+              "pop": 10,
               "odds": 0.0,
               "weight": null,
               "weightDiff": null,
@@ -2750,7 +2900,7 @@
             {
               "hn": 2,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 1.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2761,8 +2911,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 29.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2773,8 +2923,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 17.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2785,8 +2935,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 88.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2797,8 +2947,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 22.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2809,8 +2959,8 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 29.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2821,20 +2971,20 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 8.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "8.0",
               "sire": "サトノダイヤモンド",
               "broodmareSire": "Reset",
               "trainer": "細川忠"
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 6.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2845,12 +2995,12 @@
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 44.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "44.4",
               "sire": "アメリカンペイトリオット",
               "broodmareSire": "アドマイヤマックス",
               "trainer": "西山裕"
@@ -2860,15 +3010,15 @@
           "weather": "晴",
           "distance": 1300,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 10,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 14.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2879,7 +3029,7 @@
             },
             {
               "hn": 2,
-              "pop": 1,
+              "pop": 8,
               "odds": 0.0,
               "weight": null,
               "weightDiff": null,
@@ -2892,7 +3042,7 @@
             {
               "hn": 3,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 2.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2903,8 +3053,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 14.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2915,8 +3065,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 43.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2927,8 +3077,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 7.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2939,8 +3089,8 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 6.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2951,8 +3101,8 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 3.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2966,15 +3116,15 @@
           "weather": "晴",
           "distance": 1300,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 11,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 9.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2985,8 +3135,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 15.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -2997,8 +3147,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 22.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3009,8 +3159,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 11,
+              "odds": 27.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3033,20 +3183,20 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 5.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "5.2",
               "sire": "ナダル",
               "broodmareSire": "Orpen",
               "trainer": "川野勇"
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 4.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3057,20 +3207,20 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 11.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "11.1",
               "sire": "サトノクラウン",
               "broodmareSire": "バンブーエール",
               "trainer": "宮川真"
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 6.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3082,19 +3232,19 @@
             {
               "hn": 10,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 4.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "4.1",
               "sire": "モンテロッソ",
               "broodmareSire": "ブライアンズタイム",
               "trainer": "打越勇"
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 15.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3105,12 +3255,12 @@
             },
             {
               "hn": 12,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 15.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "15.8",
               "sire": "ルーラーシップ",
               "broodmareSire": "ステイゴールド",
               "trainer": "宮路洋"
@@ -3120,15 +3270,15 @@
           "weather": "晴",
           "distance": 1300,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 12,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 6.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3139,8 +3289,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 12,
+              "odds": 28.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3151,8 +3301,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 9.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3163,8 +3313,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 15.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3175,8 +3325,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 16.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3187,20 +3337,20 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 9.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "9.4",
               "sire": "ロードカナロア",
               "broodmareSire": "キャプテンスティーヴ",
               "trainer": "西山裕"
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 9.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3211,20 +3361,20 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 10.5,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "10.5",
               "sire": "ベルシャザール",
               "broodmareSire": "アサティス",
               "trainer": "倉兼育"
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 11,
+              "odds": 18.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3235,20 +3385,20 @@
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 6.5,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "6.5",
               "sire": "シュヴァルグラン",
               "broodmareSire": "Tapit",
               "trainer": "目迫大"
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 9.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3260,11 +3410,11 @@
             {
               "hn": 12,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 4.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "4.7",
               "sire": "ベストウォーリア",
               "broodmareSire": "バブルガムフェロー",
               "trainer": "國澤輝"
@@ -3274,7 +3424,7 @@
           "weather": "晴",
           "distance": 1300,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         }
       ]
     },
@@ -3287,8 +3437,8 @@
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 6.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3299,8 +3449,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 23.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3311,8 +3461,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 30.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3323,8 +3473,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 26.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3335,8 +3485,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 53.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3347,20 +3497,20 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 14.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "14.3",
               "sire": "エーシントップ",
               "broodmareSire": "スクワートルスクワート",
               "trainer": "頼本盛"
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 21.5,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3371,20 +3521,20 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 53.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "53.8",
               "sire": "ワンアンドオンリー",
               "broodmareSire": "シンボリクリスエス",
               "trainer": "池田忠"
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 53.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3395,12 +3545,12 @@
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 21.5,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "21.5",
               "sire": "モンブランテソーロ",
               "broodmareSire": "Astronomer Royal",
               "trainer": "真島正"
@@ -3408,7 +3558,7 @@
             {
               "hn": 11,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 1.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3419,20 +3569,22 @@
             },
             {
               "hn": 12,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 5.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "5.9",
               "sire": "エーシントップ",
               "broodmareSire": "エイシンヒカリ",
               "trainer": "東眞市"
             }
           ],
+          "track": "重",
+          "weather": "曇",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 2,
@@ -3440,7 +3592,7 @@
             {
               "hn": 1,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 2.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3451,8 +3603,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 23.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3463,8 +3615,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 23.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3475,8 +3627,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 7.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3487,8 +3639,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 4.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3499,8 +3651,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 4.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3511,8 +3663,8 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 5.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3523,8 +3675,8 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 15.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3534,17 +3686,19 @@
               "trainer": "中野博"
             }
           ],
+          "track": "重",
+          "weather": "曇",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 3,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 6.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3555,8 +3709,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 38.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3567,8 +3721,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 11,
+              "odds": 76.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3579,8 +3733,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 38.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3591,8 +3745,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 11,
+              "odds": 76.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3603,20 +3757,20 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 5.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "5.0",
               "sire": "サンダースノー",
               "broodmareSire": "ディープインパクト",
               "trainer": "渡辺博"
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 25.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3627,20 +3781,20 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 4.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "4.4",
               "sire": "ミスターメロディ",
               "broodmareSire": "クロフネ",
               "trainer": "川田孝"
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 5.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3651,20 +3805,20 @@
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 15.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "15.2",
               "sire": "キズナ",
               "broodmareSire": "Manipulator",
               "trainer": "中川竜"
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 15.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3676,27 +3830,29 @@
             {
               "hn": 12,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 4.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "4.0",
               "sire": "ジャスタウェイ",
               "broodmareSire": "クロフネ",
               "trainer": "真島正"
             }
           ],
+          "track": "重",
+          "weather": "曇",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 4,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 4.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3707,8 +3863,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 9.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3719,8 +3875,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 13.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3731,8 +3887,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 9.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3743,8 +3899,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 9.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3755,8 +3911,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 3.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3768,7 +3924,7 @@
             {
               "hn": 7,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 2.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3778,9 +3934,11 @@
               "trainer": "中野博"
             }
           ],
+          "track": "重",
+          "weather": "曇",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 5,
@@ -3788,7 +3946,7 @@
             {
               "hn": 1,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 2.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3799,8 +3957,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 26.5,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3811,8 +3969,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 4.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3823,8 +3981,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 10.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3835,8 +3993,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 8.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3847,8 +4005,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 3.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3859,8 +4017,8 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 66.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3871,8 +4029,8 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 22.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3883,28 +4041,30 @@
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 12.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "12.0",
               "sire": "トーセンジョーダン",
               "broodmareSire": "ダイワメジャー",
               "trainer": "東眞市"
             }
           ],
+          "track": "重",
+          "weather": "曇",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 6,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 34.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3915,8 +4075,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 22.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3927,8 +4087,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 22.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3939,8 +4099,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 22.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3951,7 +4111,7 @@
             },
             {
               "hn": 5,
-              "pop": 1,
+              "pop": 11,
               "odds": 0.0,
               "weight": null,
               "weightDiff": null,
@@ -3964,7 +4124,7 @@
             {
               "hn": 6,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 1.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3975,20 +4135,20 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 68.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "68.0",
               "sire": "ダノンプレミアム",
               "broodmareSire": "Sabmykaa",
               "trainer": "平山宏"
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 34.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -3999,20 +4159,20 @@
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 4.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "4.2",
               "sire": "エピカリス",
               "broodmareSire": "ワイルドラッシュ",
               "trainer": "真島元"
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 68.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4023,20 +4183,22 @@
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 4.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "4.0",
               "sire": "ベストウォーリア",
               "broodmareSire": "カジノドライヴ",
               "trainer": "真島元"
             }
           ],
+          "track": "重",
+          "weather": "曇",
           "distance": 1300,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 7,
@@ -4044,7 +4206,7 @@
             {
               "hn": 1,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 4.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4055,8 +4217,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 5.3,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4067,8 +4229,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 7.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4079,8 +4241,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 14.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4091,8 +4253,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 7.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4103,8 +4265,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 10.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4115,20 +4277,20 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 21.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "21.2",
               "sire": "スマートオーディン",
               "broodmareSire": "スマートロビン",
               "trainer": "柳井宏"
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 14.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4139,20 +4301,20 @@
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 10.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "10.6",
               "sire": "フィエールマン",
               "broodmareSire": "アグネスデジタル",
               "trainer": "渡辺博"
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 21.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4163,28 +4325,30 @@
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 8.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "8.4",
               "sire": "サンダースノー",
               "broodmareSire": "ネオユニヴァース",
               "trainer": "東眞市"
             }
           ],
+          "track": "重",
+          "weather": "曇",
           "distance": 1300,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 8,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 8.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4195,8 +4359,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 4.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4207,8 +4371,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 53.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4219,8 +4383,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 8.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4231,8 +4395,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 53.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4243,20 +4407,20 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 4.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "4.4",
               "sire": "Wootton Bassett",
               "broodmareSire": "Mastercraftsman",
               "trainer": "鮫島克"
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 26.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4267,20 +4431,20 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 26.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "26.8",
               "sire": "アルアイン",
               "broodmareSire": "クロフネ",
               "trainer": "井樋明"
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 6.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4292,19 +4456,19 @@
             {
               "hn": 10,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 3.5,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "3.5",
               "sire": "ルヴァンスレーヴ",
               "broodmareSire": "フジキセキ",
               "trainer": "平山宏"
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 53.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4315,27 +4479,29 @@
             },
             {
               "hn": 12,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 53.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "53.6",
               "sire": "スワーヴリチャード",
               "broodmareSire": "クロフネ",
               "trainer": "手島勝"
             }
           ],
+          "track": "重",
+          "weather": "曇",
           "distance": 1300,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 9,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
+              "pop": 11,
               "odds": 0.0,
               "weight": null,
               "weightDiff": null,
@@ -4347,8 +4513,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 7.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4359,8 +4525,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 22.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4371,8 +4537,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 7.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4383,8 +4549,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 10,
+              "odds": 44.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4395,19 +4561,19 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 4.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "4.9",
               "sire": "クリソベリル",
               "broodmareSire": "ウォーエンブレム",
               "trainer": "大島静"
             },
             {
               "hn": 7,
-              "pop": 1,
+              "pop": 11,
               "odds": 0.0,
               "weight": null,
               "weightDiff": null,
@@ -4420,19 +4586,19 @@
             {
               "hn": 8,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 3.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "3.7",
               "sire": "アドミラブル",
               "broodmareSire": "フジキセキ",
               "trainer": "頼本盛"
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 14.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4443,20 +4609,20 @@
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 5.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "5.6",
               "sire": "Sottsass",
               "broodmareSire": "Born To Sea",
               "trainer": "真島元"
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 8.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4467,28 +4633,30 @@
             },
             {
               "hn": 12,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 11.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "11.2",
               "sire": "シニスターミニスター",
               "broodmareSire": "ブライアンズタイム",
               "trainer": "土井道"
             }
           ],
+          "track": "重",
+          "weather": "曇",
           "distance": 1750,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 10,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 55.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4499,8 +4667,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 27.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4511,8 +4679,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 27.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4523,8 +4691,8 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 13.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4535,8 +4703,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 4.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4547,8 +4715,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 18.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4560,7 +4728,7 @@
             {
               "hn": 7,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 1.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4571,8 +4739,8 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 7.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4582,17 +4750,19 @@
               "trainer": "池田忠"
             }
           ],
+          "track": "重",
+          "weather": "曇",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 11,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 27.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4603,8 +4773,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 27.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4615,7 +4785,7 @@
             },
             {
               "hn": 3,
-              "pop": 1,
+              "pop": 9,
               "odds": 0.0,
               "weight": null,
               "weightDiff": null,
@@ -4628,7 +4798,7 @@
             {
               "hn": 4,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 2.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4639,8 +4809,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 3.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4651,8 +4821,8 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 13.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4663,8 +4833,8 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 27.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4675,8 +4845,8 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 6.9,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4687,28 +4857,30 @@
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 6.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "6.1",
               "sire": "アグネスデジタル",
               "broodmareSire": "ゴールドアリュール",
               "trainer": "東眞市"
             }
           ],
+          "track": "重",
+          "weather": "曇",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         },
         {
           "raceNo": 12,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 13,
+              "odds": 39.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4719,8 +4891,8 @@
             },
             {
               "hn": 2,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 26.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4731,8 +4903,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 5,
+              "odds": 11.2,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4743,19 +4915,19 @@
             },
             {
               "hn": 4,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 4,
+              "odds": 9.8,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "9.8",
               "sire": "ロードバリオス",
               "broodmareSire": "アグネスデジタル",
               "trainer": "北村欣"
             },
             {
               "hn": 5,
-              "pop": 1,
+              "pop": 14,
               "odds": 0.0,
               "weight": null,
               "weightDiff": null,
@@ -4767,12 +4939,12 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 3,
+              "odds": 8.7,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "8.7",
               "sire": "Masar",
               "broodmareSire": "Monsun",
               "trainer": "大島静"
@@ -4780,7 +4952,7 @@
             {
               "hn": 7,
               "pop": 1,
-              "odds": 0.0,
+              "odds": 2.4,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4791,20 +4963,20 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 6,
+              "odds": 13.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "13.0",
               "sire": "シビルウォー",
               "broodmareSire": "ブライアンズタイム",
               "trainer": "池田忠"
             },
             {
               "hn": 9,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 2,
+              "odds": 6.0,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4815,20 +4987,20 @@
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 7,
+              "odds": 15.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "15.6",
               "sire": "ロードカナロア",
               "broodmareSire": "アグネスタキオン",
               "trainer": "手島勝"
             },
             {
               "hn": 11,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 26.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4839,20 +5011,20 @@
             },
             {
               "hn": 12,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 26.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "26.1",
               "sire": "バンブーエール",
               "broodmareSire": "キングカメハメハ",
               "trainer": "柳井宏"
             },
             {
               "hn": 13,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 8,
+              "odds": 19.6,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -4863,20 +5035,22 @@
             },
             {
               "hn": 14,
-              "pop": 1,
-              "odds": 0.0,
+              "pop": 9,
+              "odds": 26.1,
               "weight": null,
               "weightDiff": null,
               "pos": null,
-              "jockey": "0.0",
+              "jockey": "26.1",
               "sire": "モーニン",
               "broodmareSire": "デザートキング",
               "trainer": "山田徹"
             }
           ],
+          "track": "重",
+          "weather": "曇",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2026-12-26T09:51:15.633374+09:00"
+          "oddsUpdatedAt": "2026-12-26T13:15:08.286238+09:00"
         }
       ]
     }
