@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updated": "2027-01-02T13:33:43.479220+09:00",
+  "updated": "2027-01-02T18:58:01.825935+09:00",
   "venues": [
     {
       "name": "帯広",
@@ -134,7 +134,7 @@
           "weather": "晴",
           "distance": 200,
           "surface": "直線",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00",
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
           "payouts": {
             "単勝": [
               {
@@ -294,7 +294,7 @@
           "weather": "晴",
           "distance": 200,
           "surface": "直線",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00",
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
           "payouts": {
             "単勝": [
               {
@@ -332,7 +332,7 @@
             {
               "hn": 1,
               "pop": 4,
-              "odds": 8.1,
+              "odds": 6.8,
               "weight": 874,
               "weightDiff": -9,
               "pos": null,
@@ -344,7 +344,7 @@
             {
               "hn": 2,
               "pop": 8,
-              "odds": 27.2,
+              "odds": 38.4,
               "weight": 1073,
               "weightDiff": 25,
               "pos": null,
@@ -355,8 +355,8 @@
             },
             {
               "hn": 3,
-              "pop": 7,
-              "odds": 15.3,
+              "pop": 6,
+              "odds": 19.0,
               "weight": 979,
               "weightDiff": 3,
               "pos": null,
@@ -368,7 +368,7 @@
             {
               "hn": 4,
               "pop": 1,
-              "odds": 1.8,
+              "odds": 2.2,
               "weight": 892,
               "weightDiff": -9,
               "pos": null,
@@ -380,7 +380,7 @@
             {
               "hn": 5,
               "pop": 9,
-              "odds": 27.7,
+              "odds": 45.3,
               "weight": 820,
               "weightDiff": 4,
               "pos": null,
@@ -391,8 +391,8 @@
             },
             {
               "hn": 6,
-              "pop": 6,
-              "odds": 15.2,
+              "pop": 7,
+              "odds": 23.9,
               "weight": 953,
               "weightDiff": 2,
               "pos": null,
@@ -404,10 +404,10 @@
             {
               "hn": 7,
               "pop": 5,
-              "odds": 13.4,
+              "odds": 9.5,
               "weight": 884,
               "weightDiff": 6,
-              "pos": null,
+              "pos": 2,
               "jockey": "阿部武",
               "sire": "ジェイワン",
               "broodmareSire": "ヤマトゼンシン",
@@ -415,23 +415,23 @@
             },
             {
               "hn": 8,
-              "pop": 3,
-              "odds": 7.7,
+              "pop": 2,
+              "odds": 4.6,
               "weight": 853,
               "weightDiff": 6,
-              "pos": null,
-              "jockey": "7.7",
+              "pos": 3,
+              "jockey": "4.6",
               "sire": "シマノシンザン",
               "broodmareSire": "スターシンザン",
               "trainer": "金山明"
             },
             {
               "hn": 9,
-              "pop": 2,
-              "odds": 6.4,
+              "pop": 3,
+              "odds": 5.5,
               "weight": 810,
               "weightDiff": -2,
-              "pos": null,
+              "pos": 1,
               "jockey": "臼杵龍",
               "sire": "アサヒリュウセイ",
               "broodmareSire": "インフィニティー",
@@ -440,11 +440,11 @@
             {
               "hn": 10,
               "pop": 10,
-              "odds": 70.8,
+              "odds": 110.2,
               "weight": 886,
               "weightDiff": 3,
               "pos": null,
-              "jockey": "70.8",
+              "jockey": "110.2",
               "sire": "コウシュハレガシー",
               "broodmareSire": "ショーウンリキ",
               "trainer": "大友人"
@@ -454,18 +454,48 @@
           "weather": "晴",
           "distance": 200,
           "surface": "直線",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "550円",
+                "payout": 3
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "150円",
+                "payout": 3
+              },
+              {
+                "horses": "170円",
+                "payout": 4
+              },
+              {
+                "horses": "140円",
+                "payout": 2
+              },
+              {
+                "horses": "550円",
+                "payout": 2
+              },
+              {
+                "horses": "1,860円",
+                "payout": 8
+              }
+            ]
+          }
         },
         {
           "raceNo": 4,
           "entries": [
             {
               "hn": 1,
-              "pop": 4,
-              "odds": 6.8,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 1,
+              "odds": 3.9,
+              "weight": 949,
+              "weightDiff": 10,
+              "pos": 1,
               "jockey": "中村太",
               "sire": "マツカゼウンカイ",
               "broodmareSire": "サンデーブライアン",
@@ -473,10 +503,10 @@
             },
             {
               "hn": 2,
-              "pop": 2,
-              "odds": 4.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 26.9,
+              "weight": 930,
+              "weightDiff": 6,
               "pos": null,
               "jockey": "大橋優",
               "sire": "ミノルシンザン",
@@ -486,9 +516,9 @@
             {
               "hn": 3,
               "pop": 6,
-              "odds": 11.1,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 8.5,
+              "weight": 940,
+              "weightDiff": 5,
               "pos": null,
               "jockey": "臼杵龍",
               "sire": "スピードフジ",
@@ -498,9 +528,9 @@
             {
               "hn": 4,
               "pop": 10,
-              "odds": 18.6,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 37.9,
+              "weight": 954,
+              "weightDiff": -16,
               "pos": null,
               "jockey": "島津新",
               "sire": "フウジンライデン",
@@ -509,10 +539,10 @@
             },
             {
               "hn": 5,
-              "pop": 9,
-              "odds": 16.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 14.3,
+              "weight": 924,
+              "weightDiff": 12,
               "pos": null,
               "jockey": "金田利",
               "sire": "カワノイニーツィオ",
@@ -521,10 +551,10 @@
             },
             {
               "hn": 6,
-              "pop": 5,
-              "odds": 6.9,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 10.7,
+              "weight": 896,
+              "weightDiff": 16,
               "pos": null,
               "jockey": "西将太",
               "sire": "センショウニシキ",
@@ -533,10 +563,10 @@
             },
             {
               "hn": 7,
-              "pop": 7,
-              "odds": 13.9,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 6.8,
+              "weight": 859,
+              "weightDiff": 13,
               "pos": null,
               "jockey": "尾瀬雄",
               "sire": "ホクショウユヅル",
@@ -545,22 +575,22 @@
             },
             {
               "hn": 8,
-              "pop": 8,
-              "odds": 14.8,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "14.8",
+              "pop": 2,
+              "odds": 5.0,
+              "weight": 993,
+              "weightDiff": 4,
+              "pos": 2,
+              "jockey": "5.0",
               "sire": "コウシュハウンカイ",
               "broodmareSire": "ナリタボブサップ",
               "trainer": "坂本東"
             },
             {
               "hn": 9,
-              "pop": 3,
-              "odds": 6.1,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 6.7,
+              "weight": 972,
+              "weightDiff": 11,
               "pos": null,
               "jockey": "鈴木恵",
               "sire": "ホリセンショウ",
@@ -569,12 +599,12 @@
             },
             {
               "hn": 10,
-              "pop": 1,
-              "odds": 4.3,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "4.3",
+              "pop": 3,
+              "odds": 6.0,
+              "weight": 962,
+              "weightDiff": 1,
+              "pos": 3,
+              "jockey": "6.0",
               "sire": "コウシュハウンカイ",
               "broodmareSire": "インフィニティー",
               "trainer": "今井茂"
@@ -584,7 +614,37 @@
           "weather": "晴",
           "distance": 200,
           "surface": "直線",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "390円",
+                "payout": 1
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "150円",
+                "payout": 2
+              },
+              {
+                "horses": "140円",
+                "payout": 1
+              },
+              {
+                "horses": "200円",
+                "payout": 4
+              },
+              {
+                "horses": "680円",
+                "payout": 3
+              },
+              {
+                "horses": "1,600円",
+                "payout": 5
+              }
+            ]
+          }
         },
         {
           "raceNo": 5,
@@ -593,9 +653,9 @@
               "hn": 1,
               "pop": 5,
               "odds": 8.1,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "weight": 991,
+              "weightDiff": 4,
+              "pos": 1,
               "jockey": "西謙一",
               "sire": "ブラックシシ",
               "broodmareSire": "コーネルトップ",
@@ -604,9 +664,9 @@
             {
               "hn": 2,
               "pop": 3,
-              "odds": 5.5,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 4.1,
+              "weight": 1036,
+              "weightDiff": 4,
               "pos": null,
               "jockey": "菊池一",
               "sire": "キタノキセキ",
@@ -615,10 +675,10 @@
             },
             {
               "hn": 3,
-              "pop": 4,
-              "odds": 6.9,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 54.9,
+              "weight": 933,
+              "weightDiff": -1,
               "pos": null,
               "jockey": "村上章",
               "sire": "ジェイファースト",
@@ -627,10 +687,10 @@
             },
             {
               "hn": 4,
-              "pop": 9,
-              "odds": 17.4,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 7.7,
+              "weight": 949,
+              "weightDiff": 2,
               "pos": null,
               "jockey": "大友一",
               "sire": "ジェイワン",
@@ -640,10 +700,10 @@
             {
               "hn": 5,
               "pop": 1,
-              "odds": 4.3,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "odds": 3.2,
+              "weight": 1043,
+              "weightDiff": -3,
+              "pos": 3,
               "jockey": "今井千",
               "sire": "フジダイビクトリー",
               "broodmareSire": "コマローレンス",
@@ -651,10 +711,10 @@
             },
             {
               "hn": 6,
-              "pop": 5,
-              "odds": 8.1,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 88.9,
+              "weight": 1006,
+              "weightDiff": 3,
               "pos": null,
               "jockey": "船山蔵",
               "sire": "ブラックシシ",
@@ -663,10 +723,10 @@
             },
             {
               "hn": 7,
-              "pop": 10,
-              "odds": 40.7,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 22.3,
+              "weight": 1017,
+              "weightDiff": 8,
               "pos": null,
               "jockey": "長澤幸",
               "sire": "イノリノチカラ",
@@ -675,12 +735,12 @@
             },
             {
               "hn": 8,
-              "pop": 8,
-              "odds": 13.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 65.2,
+              "weight": 926,
+              "weightDiff": -9,
               "pos": null,
-              "jockey": "13.0",
+              "jockey": "65.2",
               "sire": "コウシュハウンカイ",
               "broodmareSire": "ゴールデンタイガー",
               "trainer": "松田道"
@@ -688,10 +748,10 @@
             {
               "hn": 9,
               "pop": 2,
-              "odds": 5.4,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "odds": 3.9,
+              "weight": 924,
+              "weightDiff": 2,
+              "pos": 2,
               "jockey": "島津新",
               "sire": "フジダイビクトリー",
               "broodmareSire": "ミタコトナイ",
@@ -699,12 +759,12 @@
             },
             {
               "hn": 10,
-              "pop": 7,
-              "odds": 9.1,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 9.3,
+              "weight": 1012,
+              "weightDiff": 19,
               "pos": null,
-              "jockey": "9.1",
+              "jockey": "9.3",
               "sire": "ミタコトナイ",
               "broodmareSire": "ナリタボブサップ",
               "trainer": "金山明"
@@ -714,18 +774,48 @@
           "weather": "晴",
           "distance": 200,
           "surface": "直線",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "810円",
+                "payout": 5
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "230円",
+                "payout": 5
+              },
+              {
+                "horses": "150円",
+                "payout": 2
+              },
+              {
+                "horses": "170円",
+                "payout": 3
+              },
+              {
+                "horses": "1,480円",
+                "payout": 5
+              },
+              {
+                "horses": "2,290円",
+                "payout": 11
+              }
+            ]
+          }
         },
         {
           "raceNo": 6,
           "entries": [
             {
               "hn": 1,
-              "pop": 7,
-              "odds": 17.6,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 5,
+              "odds": 10.4,
+              "weight": 946,
+              "weightDiff": -11,
+              "pos": 3,
               "jockey": "小畑盛",
               "sire": "テルシゲ",
               "broodmareSire": "バンゼン",
@@ -733,10 +823,10 @@
             },
             {
               "hn": 2,
-              "pop": 6,
-              "odds": 14.8,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 2,
+              "odds": 5.5,
+              "weight": 871,
+              "weightDiff": 19,
               "pos": null,
               "jockey": "島津新",
               "sire": "フナノクン",
@@ -746,9 +836,9 @@
             {
               "hn": 3,
               "pop": 1,
-              "odds": 3.3,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 2.3,
+              "weight": 916,
+              "weightDiff": 4,
               "pos": null,
               "jockey": "今井千",
               "sire": "ミノルユウセン",
@@ -757,10 +847,10 @@
             },
             {
               "hn": 4,
-              "pop": 3,
-              "odds": 4.1,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 19.9,
+              "weight": 918,
+              "weightDiff": -2,
               "pos": null,
               "jockey": "金田利",
               "sire": "ブラックシシ",
@@ -769,10 +859,10 @@
             },
             {
               "hn": 5,
-              "pop": 2,
-              "odds": 4.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 19.3,
+              "weight": 872,
+              "weightDiff": 8,
               "pos": null,
               "jockey": "阿部優",
               "sire": "ジェイワン",
@@ -782,9 +872,9 @@
             {
               "hn": 6,
               "pop": 4,
-              "odds": 8.5,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 6.3,
+              "weight": 1004,
+              "weightDiff": 23,
               "pos": null,
               "jockey": "鈴木恵",
               "sire": "キタノイチタロウ",
@@ -793,11 +883,11 @@
             },
             {
               "hn": 7,
-              "pop": 7,
-              "odds": 17.6,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 6,
+              "odds": 12.3,
+              "weight": 940,
+              "weightDiff": -3,
+              "pos": 2,
               "jockey": "阿部武",
               "sire": "サクラダイチ",
               "broodmareSire": "ニシキダイジン",
@@ -805,23 +895,23 @@
             },
             {
               "hn": 8,
-              "pop": 9,
-              "odds": 30.6,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 61.1,
+              "weight": 834,
+              "weightDiff": -10,
               "pos": null,
-              "jockey": "30.6",
+              "jockey": "61.1",
               "sire": "ファーストタロウ",
               "broodmareSire": "コジロウスペシャル",
               "trainer": "鈴木邦"
             },
             {
               "hn": 9,
-              "pop": 5,
-              "odds": 9.9,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 3,
+              "odds": 5.8,
+              "weight": 898,
+              "weightDiff": -6,
+              "pos": 1,
               "jockey": "西謙一",
               "sire": "スピードフジ",
               "broodmareSire": "ヤマトゼンシン",
@@ -829,33 +919,63 @@
             },
             {
               "hn": 10,
-              "pop": 10,
-              "odds": 35.3,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 41.5,
+              "weight": 926,
+              "weightDiff": -2,
               "pos": null,
-              "jockey": "35.3",
+              "jockey": "41.5",
               "sire": "サクラダイチ",
               "broodmareSire": "アキバオーショウ",
               "trainer": "坂本東"
             }
           ],
           "track": "重",
-          "weather": "晴",
+          "weather": "曇",
           "distance": 200,
           "surface": "直線",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "580円",
+                "payout": 3
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "140円",
+                "payout": 1
+              },
+              {
+                "horses": "220円",
+                "payout": 5
+              },
+              {
+                "horses": "240円",
+                "payout": 6
+              },
+              {
+                "horses": "1,170円",
+                "payout": 5
+              },
+              {
+                "horses": "1,780円",
+                "payout": 9
+              }
+            ]
+          }
         },
         {
           "raceNo": 7,
           "entries": [
             {
               "hn": 1,
-              "pop": 2,
-              "odds": 5.2,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 1,
+              "odds": 1.6,
+              "weight": 1073,
+              "weightDiff": -11,
+              "pos": 1,
               "jockey": "西謙一",
               "sire": "タキニシダイヤ",
               "broodmareSire": "ダイヤキンショウ",
@@ -864,9 +984,9 @@
             {
               "hn": 2,
               "pop": 10,
-              "odds": 35.8,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 137.3,
+              "weight": 1043,
+              "weightDiff": 5,
               "pos": null,
               "jockey": "船山蔵",
               "sire": "インフィニティー",
@@ -875,10 +995,10 @@
             },
             {
               "hn": 3,
-              "pop": 9,
-              "odds": 22.8,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 89.2,
+              "weight": 966,
+              "weightDiff": -1,
               "pos": null,
               "jockey": "島津新",
               "sire": "アースパワー",
@@ -887,10 +1007,10 @@
             },
             {
               "hn": 4,
-              "pop": 6,
-              "odds": 9.3,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 25.2,
+              "weight": 962,
+              "weightDiff": -5,
               "pos": null,
               "jockey": "長澤幸",
               "sire": "ホンインボウ",
@@ -899,10 +1019,10 @@
             },
             {
               "hn": 5,
-              "pop": 8,
-              "odds": 20.9,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 12.9,
+              "weight": 1049,
+              "weightDiff": 12,
               "pos": null,
               "jockey": "吉田理",
               "sire": "カネサテンリュウ",
@@ -911,10 +1031,10 @@
             },
             {
               "hn": 6,
-              "pop": 5,
-              "odds": 8.9,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 9.7,
+              "weight": 1078,
+              "weightDiff": 10,
               "pos": null,
               "jockey": "尾瀬雄",
               "sire": "ブラックシシ",
@@ -923,11 +1043,11 @@
             },
             {
               "hn": 7,
-              "pop": 3,
-              "odds": 6.1,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 5,
+              "odds": 10.1,
+              "weight": 1085,
+              "weightDiff": 7,
+              "pos": 2,
               "jockey": "菊池一",
               "sire": "ナカゼンスピード",
               "broodmareSire": "アラナミライデン",
@@ -935,23 +1055,23 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 3.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 3,
+              "odds": 6.9,
+              "weight": 1006,
+              "weightDiff": -6,
               "pos": null,
-              "jockey": "3.0",
+              "jockey": "6.9",
               "sire": "アローファイター",
               "broodmareSire": "カネサテンリュウ",
               "trainer": "服部義"
             },
             {
               "hn": 9,
-              "pop": 4,
-              "odds": 6.4,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 2,
+              "odds": 6.2,
+              "weight": 1121,
+              "weightDiff": 7,
+              "pos": 3,
               "jockey": "村上章",
               "sire": "キタノタイショウ",
               "broodmareSire": "グレイトアマゾン",
@@ -959,32 +1079,62 @@
             },
             {
               "hn": 10,
-              "pop": 7,
-              "odds": 13.9,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 98.8,
+              "weight": 1049,
+              "weightDiff": 14,
               "pos": null,
-              "jockey": "13.9",
+              "jockey": "98.8",
               "sire": "ニュートリノ",
               "broodmareSire": "コトブキセンプー",
               "trainer": "森芳浩"
             }
           ],
           "track": "重",
-          "weather": "晴",
+          "weather": "曇",
           "distance": 200,
           "surface": "直線",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "160円",
+                "payout": 1
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "120円",
+                "payout": 1
+              },
+              {
+                "horses": "270円",
+                "payout": 6
+              },
+              {
+                "horses": "170円",
+                "payout": 4
+              },
+              {
+                "horses": "320円",
+                "payout": 1
+              },
+              {
+                "horses": "780円",
+                "payout": 3
+              }
+            ]
+          }
         },
         {
           "raceNo": 8,
           "entries": [
             {
               "hn": 1,
-              "pop": 6,
-              "odds": 26.1,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 44.0,
+              "weight": 1138,
+              "weightDiff": 2,
               "pos": null,
               "jockey": "鈴木恵",
               "sire": "インフィニティー",
@@ -993,11 +1143,11 @@
             },
             {
               "hn": 2,
-              "pop": 3,
-              "odds": 12.7,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 4,
+              "odds": 17.0,
+              "weight": 1120,
+              "weightDiff": -16,
+              "pos": 3,
               "jockey": "長澤幸",
               "sire": "カネサブラック",
               "broodmareSire": "ホクリュウイチ",
@@ -1005,10 +1155,10 @@
             },
             {
               "hn": 3,
-              "pop": 5,
-              "odds": 16.3,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 3,
+              "odds": 9.8,
+              "weight": 1248,
+              "weightDiff": 25,
               "pos": null,
               "jockey": "阿部優",
               "sire": "キタノオーロラ",
@@ -1018,10 +1168,10 @@
             {
               "hn": 4,
               "pop": 2,
-              "odds": 11.3,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "odds": 6.6,
+              "weight": 1219,
+              "weightDiff": 3,
+              "pos": 1,
               "jockey": "西謙一",
               "sire": "スピードフジ",
               "broodmareSire": "ヤマトゼンシン",
@@ -1031,9 +1181,9 @@
               "hn": 5,
               "pop": 1,
               "odds": 1.1,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "weight": 1111,
+              "weightDiff": 13,
+              "pos": 2,
               "jockey": "阿部武",
               "sire": "ナリタボブサップ",
               "broodmareSire": "アキバオーショウ",
@@ -1041,10 +1191,10 @@
             },
             {
               "hn": 6,
-              "pop": 4,
-              "odds": 16.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 17.8,
+              "weight": 1150,
+              "weightDiff": 8,
               "pos": null,
               "jockey": "西将太",
               "sire": "シベチャタイガー",
@@ -1053,10 +1203,10 @@
             },
             {
               "hn": 7,
-              "pop": 7,
-              "odds": 29.4,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 43.5,
+              "weight": 1173,
+              "weightDiff": -26,
               "pos": null,
               "jockey": "金田利",
               "sire": "アローファイター",
@@ -1065,21 +1215,43 @@
             }
           ],
           "track": "重",
-          "weather": "晴",
+          "weather": "曇",
           "distance": 200,
           "surface": "直線",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "660円",
+                "payout": 2
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "150円",
+                "payout": 2
+              },
+              {
+                "horses": "100円",
+                "payout": 1
+              },
+              {
+                "horses": "180円",
+                "payout": 1
+              }
+            ]
+          }
         },
         {
           "raceNo": 9,
           "entries": [
             {
               "hn": 1,
-              "pop": 5,
-              "odds": 12.2,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 9,
+              "odds": 53.5,
+              "weight": 1023,
+              "weightDiff": 12,
+              "pos": 3,
               "jockey": "尾瀬雄",
               "sire": "フクノカミカゼ",
               "broodmareSire": "ホワイトキャップ",
@@ -1087,10 +1259,10 @@
             },
             {
               "hn": 2,
-              "pop": 5,
-              "odds": 12.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 17.6,
+              "weight": 1090,
+              "weightDiff": 6,
               "pos": null,
               "jockey": "長澤幸",
               "sire": "ニシキエーカン",
@@ -1099,10 +1271,10 @@
             },
             {
               "hn": 3,
-              "pop": 10,
-              "odds": 20.3,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 20.4,
+              "weight": 1022,
+              "weightDiff": 5,
               "pos": null,
               "jockey": "小畑盛",
               "sire": "レットダイヤ",
@@ -1111,10 +1283,10 @@
             },
             {
               "hn": 4,
-              "pop": 4,
-              "odds": 8.7,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 3,
+              "odds": 6.1,
+              "weight": 1045,
+              "weightDiff": -15,
               "pos": null,
               "jockey": "渡来心",
               "sire": "ホクショウメジャー",
@@ -1123,10 +1295,10 @@
             },
             {
               "hn": 5,
-              "pop": 7,
-              "odds": 15.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 7.8,
+              "weight": 978,
+              "weightDiff": -4,
               "pos": null,
               "jockey": "島津新",
               "sire": "イノリノチカラ",
@@ -1136,10 +1308,10 @@
             {
               "hn": 6,
               "pop": 2,
-              "odds": 6.5,
-              "weight": null,
+              "odds": 5.9,
+              "weight": 1034,
               "weightDiff": null,
-              "pos": null,
+              "pos": 2,
               "jockey": "鈴木恵",
               "sire": "ミタコトナイ",
               "broodmareSire": "カネサブラック",
@@ -1147,10 +1319,10 @@
             },
             {
               "hn": 7,
-              "pop": 8,
-              "odds": 16.6,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 86.1,
+              "weight": 1025,
+              "weightDiff": 20,
               "pos": null,
               "jockey": "阿部武",
               "sire": "フジダイビクトリー",
@@ -1160,21 +1332,21 @@
             {
               "hn": 8,
               "pop": 1,
-              "odds": 2.2,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "2.2",
+              "odds": 2.1,
+              "weight": 1058,
+              "weightDiff": 6,
+              "pos": 1,
+              "jockey": "2.1",
               "sire": "コウシュハウンカイ",
               "broodmareSire": "キタノイチオク",
               "trainer": "今井茂"
             },
             {
               "hn": 9,
-              "pop": 3,
-              "odds": 7.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 6.2,
+              "weight": 1063,
+              "weightDiff": -8,
               "pos": null,
               "jockey": "西将太",
               "sire": "フジダイビクトリー",
@@ -1184,21 +1356,51 @@
             {
               "hn": 10,
               "pop": 8,
-              "odds": 16.6,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 44.0,
+              "weight": 955,
+              "weightDiff": -2,
               "pos": null,
-              "jockey": "16.6",
+              "jockey": "44.0",
               "sire": "ライデンロック",
               "broodmareSire": "ウンカイ",
               "trainer": "岩本利"
             }
           ],
           "track": "重",
-          "weather": "晴",
+          "weather": "曇",
           "distance": 200,
           "surface": "直線",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "210円",
+                "payout": 1
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "120円",
+                "payout": 1
+              },
+              {
+                "horses": "140円",
+                "payout": 2
+              },
+              {
+                "horses": "810円",
+                "payout": 9
+              },
+              {
+                "horses": "570円",
+                "payout": 2
+              },
+              {
+                "horses": "570円",
+                "payout": 2
+              }
+            ]
+          }
         },
         {
           "raceNo": 10,
@@ -1206,10 +1408,10 @@
             {
               "hn": 1,
               "pop": 1,
-              "odds": 1.7,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "odds": 1.3,
+              "weight": 1030,
+              "weightDiff": 2,
+              "pos": 1,
               "jockey": "今井千",
               "sire": "ミタコトナイ",
               "broodmareSire": "ホクショウファイト",
@@ -1217,10 +1419,10 @@
             },
             {
               "hn": 2,
-              "pop": 6,
-              "odds": 14.8,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 18.3,
+              "weight": 1054,
+              "weightDiff": 1,
               "pos": null,
               "jockey": "小畑盛",
               "sire": "ガンバルダゾ",
@@ -1229,9 +1431,9 @@
             },
             {
               "hn": 3,
-              "pop": 9,
-              "odds": 21.4,
-              "weight": null,
+              "pop": 8,
+              "odds": 68.5,
+              "weight": 984,
               "weightDiff": null,
               "pos": null,
               "jockey": "阿部武",
@@ -1241,11 +1443,11 @@
             },
             {
               "hn": 4,
-              "pop": 3,
-              "odds": 9.1,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 4,
+              "odds": 13.9,
+              "weight": 1090,
+              "weightDiff": -3,
+              "pos": 2,
               "jockey": "金田利",
               "sire": "キタノドリーマー",
               "broodmareSire": "フクイチ",
@@ -1254,9 +1456,9 @@
             {
               "hn": 5,
               "pop": 2,
-              "odds": 5.8,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 4.1,
+              "weight": 1034,
+              "weightDiff": 7,
               "pos": null,
               "jockey": "西謙一",
               "sire": "キタノタイショウ",
@@ -1265,9 +1467,9 @@
             },
             {
               "hn": 6,
-              "pop": 8,
-              "odds": 16.0,
-              "weight": null,
+              "pop": 7,
+              "odds": 53.5,
+              "weight": 1020,
               "weightDiff": null,
               "pos": null,
               "jockey": "長澤幸",
@@ -1277,10 +1479,10 @@
             },
             {
               "hn": 7,
-              "pop": 4,
-              "odds": 11.3,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 32.7,
+              "weight": 1077,
+              "weightDiff": 3,
               "pos": null,
               "jockey": "西将太",
               "sire": "カネサテンリュウ",
@@ -1289,11 +1491,11 @@
             },
             {
               "hn": 8,
-              "pop": 5,
-              "odds": 13.7,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 3,
+              "odds": 11.8,
+              "weight": 1073,
+              "weightDiff": 11,
+              "pos": 3,
               "jockey": "渡来心",
               "sire": "ジェイワン",
               "broodmareSire": "ウンカイ",
@@ -1301,33 +1503,63 @@
             },
             {
               "hn": 9,
-              "pop": 6,
-              "odds": 14.8,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 70.0,
+              "weight": 1113,
+              "weightDiff": -10,
               "pos": null,
-              "jockey": "14.8",
+              "jockey": "70.0",
               "sire": "フクノカミカゼ",
               "broodmareSire": "ホクショウファイト",
               "trainer": "鈴木邦"
             }
           ],
-          "track": "重",
-          "weather": "晴",
+          "track": "稍重",
+          "weather": "曇",
           "distance": 200,
           "surface": "直線",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "130円",
+                "payout": 1
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "110円",
+                "payout": 1
+              },
+              {
+                "horses": "200円",
+                "payout": 4
+              },
+              {
+                "horses": "180円",
+                "payout": 3
+              },
+              {
+                "horses": "770円",
+                "payout": 3
+              },
+              {
+                "horses": "700円",
+                "payout": 3
+              }
+            ]
+          }
         },
         {
           "raceNo": 11,
           "entries": [
             {
               "hn": 1,
-              "pop": 6,
-              "odds": 11.2,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 7,
+              "odds": 12.3,
+              "weight": 1105,
+              "weightDiff": -3,
+              "pos": 3,
               "jockey": "赤塚健",
               "sire": "レットダイヤ",
               "broodmareSire": "マルゼンタイコー",
@@ -1335,10 +1567,10 @@
             },
             {
               "hn": 2,
-              "pop": 3,
-              "odds": 7.7,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 1,
+              "odds": 3.8,
+              "weight": 1078,
+              "weightDiff": 8,
               "pos": null,
               "jockey": "鈴木恵",
               "sire": "オレノココロ",
@@ -1348,9 +1580,9 @@
             {
               "hn": 3,
               "pop": 4,
-              "odds": 10.4,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 6.5,
+              "weight": 1116,
+              "weightDiff": -1,
               "pos": null,
               "jockey": "西将太",
               "sire": "インフィニティー",
@@ -1359,10 +1591,10 @@
             },
             {
               "hn": 4,
-              "pop": 10,
-              "odds": 16.8,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 3,
+              "odds": 5.4,
+              "weight": 1108,
+              "weightDiff": -4,
               "pos": null,
               "jockey": "長澤幸",
               "sire": "テルシゲ",
@@ -1371,10 +1603,10 @@
             },
             {
               "hn": 5,
-              "pop": 9,
-              "odds": 15.1,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 50.6,
+              "weight": 1110,
+              "weightDiff": -4,
               "pos": null,
               "jockey": "中原蓮",
               "sire": "ホリセンショウ",
@@ -1383,10 +1615,10 @@
             },
             {
               "hn": 6,
-              "pop": 2,
-              "odds": 5.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 7.8,
+              "weight": 1047,
+              "weightDiff": -3,
               "pos": null,
               "jockey": "今井千",
               "sire": "ジャングルソング",
@@ -1395,11 +1627,11 @@
             },
             {
               "hn": 7,
-              "pop": 8,
-              "odds": 13.1,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 6,
+              "odds": 7.9,
+              "weight": 1111,
+              "weightDiff": -6,
+              "pos": 2,
               "jockey": "渡来心",
               "sire": "フジダイビクトリー",
               "broodmareSire": "禅 福",
@@ -1407,22 +1639,22 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 2.7,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 18.8,
+              "weight": 1026,
+              "weightDiff": -8,
               "pos": null,
-              "jockey": "2.7",
+              "jockey": "18.8",
               "sire": "ゴールデンフジ",
               "broodmareSire": "ウンカイ",
               "trainer": "鈴木邦"
             },
             {
               "hn": 9,
-              "pop": 4,
-              "odds": 10.4,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 29.9,
+              "weight": 1057,
+              "weightDiff": 11,
               "pos": null,
               "jockey": "菊池一",
               "sire": "キタノドリーマー",
@@ -1431,32 +1663,62 @@
             },
             {
               "hn": 10,
-              "pop": 7,
-              "odds": 12.1,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "12.1",
+              "pop": 2,
+              "odds": 4.6,
+              "weight": 1077,
+              "weightDiff": -2,
+              "pos": 1,
+              "jockey": "4.6",
               "sire": "ホクショウメジャー",
               "broodmareSire": "キタノドリーマー",
               "trainer": "坂本東"
             }
           ],
-          "track": "重",
-          "weather": "晴",
+          "track": "稍重",
+          "weather": "曇",
           "distance": 200,
           "surface": "直線",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "460円",
+                "payout": 2
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "210円",
+                "payout": 3
+              },
+              {
+                "horses": "260円",
+                "payout": 5
+              },
+              {
+                "horses": "380円",
+                "payout": 7
+              },
+              {
+                "horses": "990円",
+                "payout": 2
+              },
+              {
+                "horses": "2,160円",
+                "payout": 10
+              }
+            ]
+          }
         },
         {
           "raceNo": 12,
           "entries": [
             {
               "hn": 1,
-              "pop": 2,
-              "odds": 3.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 1,
+              "odds": 4.1,
+              "weight": 1049,
+              "weightDiff": -1,
               "pos": null,
               "jockey": "中村太",
               "sire": "ジャングルソング",
@@ -1465,10 +1727,10 @@
             },
             {
               "hn": 2,
-              "pop": 3,
-              "odds": 9.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 7.7,
+              "weight": 1088,
+              "weightDiff": 1,
               "pos": null,
               "jockey": "阿部優",
               "sire": "レットダイヤ",
@@ -1477,10 +1739,10 @@
             },
             {
               "hn": 3,
-              "pop": 4,
-              "odds": 9.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 2,
+              "odds": 4.3,
+              "weight": 1126,
+              "weightDiff": -10,
               "pos": null,
               "jockey": "尾瀬雄",
               "sire": "レットダイヤ",
@@ -1489,10 +1751,10 @@
             },
             {
               "hn": 4,
-              "pop": 7,
-              "odds": 16.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 30.4,
+              "weight": 1052,
+              "weightDiff": -8,
               "pos": null,
               "jockey": "西謙一",
               "sire": "ナリタボブサップ",
@@ -1501,10 +1763,10 @@
             },
             {
               "hn": 5,
-              "pop": 6,
-              "odds": 15.1,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 6.6,
+              "weight": 1069,
+              "weightDiff": -10,
               "pos": null,
               "jockey": "赤塚健",
               "sire": "ホリセンショウ",
@@ -1513,10 +1775,10 @@
             },
             {
               "hn": 6,
-              "pop": 9,
-              "odds": 20.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 7.0,
+              "weight": 1056,
+              "weightDiff": 9,
               "pos": null,
               "jockey": "金田利",
               "sire": "レットダイヤ",
@@ -1525,10 +1787,10 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 2.3,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 9.2,
+              "weight": 1030,
+              "weightDiff": -5,
               "pos": null,
               "jockey": "鈴木恵",
               "sire": "インフィニティー",
@@ -1537,10 +1799,10 @@
             },
             {
               "hn": 8,
-              "pop": 8,
-              "odds": 16.9,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 3,
+              "odds": 5.5,
+              "weight": 1037,
+              "weightDiff": 10,
               "pos": null,
               "jockey": "西将太",
               "sire": "ワールドピサ",
@@ -1549,22 +1811,22 @@
             },
             {
               "hn": 9,
-              "pop": 5,
-              "odds": 11.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 29.8,
+              "weight": 1004,
+              "weightDiff": -1,
               "pos": null,
-              "jockey": "11.0",
+              "jockey": "29.8",
               "sire": "コウシュハウンカイ",
               "broodmareSire": "コマローレンス",
               "trainer": "松田道"
             }
           ],
-          "track": "重",
-          "weather": "晴",
+          "track": "稍重",
+          "weather": "曇",
           "distance": 200,
           "surface": "直線",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00"
         }
       ]
     },
@@ -1700,7 +1962,7 @@
           "weather": "晴",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00",
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
           "payouts": {
             "単勝": [
               {
@@ -1864,7 +2126,7 @@
           "weather": "晴",
           "distance": 900,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00",
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
           "payouts": {
             "単勝": [
               {
@@ -2076,7 +2338,7 @@
           "weather": "晴",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00",
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
           "payouts": {
             "単勝": [
               {
@@ -2287,7 +2549,7 @@
           "weather": "晴",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00",
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
           "payouts": {
             "単勝": [
               {
@@ -2499,7 +2761,7 @@
           "weather": "晴",
           "distance": 1500,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00",
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
           "payouts": {
             "単勝": [
               {
@@ -2541,7 +2803,7 @@
             {
               "hn": 1,
               "pop": 10,
-              "odds": 71.4,
+              "odds": 32.5,
               "weight": 441,
               "weightDiff": 4,
               "pos": null,
@@ -2552,8 +2814,8 @@
             },
             {
               "hn": 2,
-              "pop": 5,
-              "odds": 21.3,
+              "pop": 6,
+              "odds": 19.0,
               "weight": 458,
               "weightDiff": -1,
               "pos": null,
@@ -2564,8 +2826,8 @@
             },
             {
               "hn": 3,
-              "pop": 9,
-              "odds": 43.3,
+              "pop": 8,
+              "odds": 20.5,
               "weight": 499,
               "weightDiff": 10,
               "pos": null,
@@ -2577,7 +2839,7 @@
             {
               "hn": 4,
               "pop": 11,
-              "odds": 83.7,
+              "odds": 171.7,
               "weight": 442,
               "weightDiff": -6,
               "pos": null,
@@ -2588,11 +2850,11 @@
             },
             {
               "hn": 5,
-              "pop": 4,
-              "odds": 16.2,
+              "pop": 7,
+              "odds": 19.4,
               "weight": 491,
               "weightDiff": -4,
-              "pos": null,
+              "pos": 1,
               "jockey": "古岡勇",
               "sire": "フリオーソ",
               "broodmareSire": "マンハッタンカフェ",
@@ -2601,19 +2863,19 @@
             {
               "hn": 6,
               "pop": 2,
-              "odds": 4.2,
+              "odds": 4.3,
               "weight": 441,
               "weightDiff": 14,
-              "pos": null,
-              "jockey": "4.2",
+              "pos": 3,
+              "jockey": "4.3",
               "sire": "ミッキーアイル",
               "broodmareSire": "ハービンジャー",
               "trainer": "山崎誠"
             },
             {
               "hn": 7,
-              "pop": 7,
-              "odds": 28.9,
+              "pop": 9,
+              "odds": 25.9,
               "weight": 456,
               "weightDiff": -1,
               "pos": null,
@@ -2625,11 +2887,11 @@
             {
               "hn": 8,
               "pop": 1,
-              "odds": 1.8,
+              "odds": 2.0,
               "weight": 436,
               "weightDiff": -2,
               "pos": null,
-              "jockey": "1.8",
+              "jockey": "2.0",
               "sire": "アルバート",
               "broodmareSire": "ロードカナロア",
               "trainer": "林隆之"
@@ -2637,7 +2899,7 @@
             {
               "hn": 9,
               "pop": 12,
-              "odds": 132.6,
+              "odds": 241.7,
               "weight": 481,
               "weightDiff": -4,
               "pos": null,
@@ -2648,12 +2910,12 @@
             },
             {
               "hn": 10,
-              "pop": 8,
-              "odds": 31.4,
+              "pop": 5,
+              "odds": 16.4,
               "weight": 457,
               "weightDiff": 3,
-              "pos": null,
-              "jockey": "31.4",
+              "pos": 2,
+              "jockey": "16.4",
               "sire": "アドミラブル",
               "broodmareSire": "プリサイスエンド",
               "trainer": "八木喜"
@@ -2661,7 +2923,7 @@
             {
               "hn": 11,
               "pop": 3,
-              "odds": 4.9,
+              "odds": 5.5,
               "weight": 447,
               "weightDiff": null,
               "pos": null,
@@ -2672,12 +2934,12 @@
             },
             {
               "hn": 12,
-              "pop": 6,
-              "odds": 28.4,
+              "pop": 4,
+              "odds": 14.5,
               "weight": 485,
               "weightDiff": -11,
               "pos": null,
-              "jockey": "28.4",
+              "jockey": "14.5",
               "sire": "ローレルゲレイロ",
               "broodmareSire": "エンパイアメーカー",
               "trainer": "田島寿"
@@ -2687,15 +2949,49 @@
           "weather": "晴",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "1,940円",
+                "payout": 7
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "410円",
+                "payout": 5
+              },
+              {
+                "horses": "360円",
+                "payout": 4
+              },
+              {
+                "horses": "210円",
+                "payout": 3
+              },
+              {
+                "horses": "2,880円",
+                "payout": 10
+              },
+              {
+                "horses": "14,260円",
+                "payout": 32
+              },
+              {
+                "horses": "4,130円",
+                "payout": 11
+              }
+            ]
+          }
         },
         {
           "raceNo": 7,
           "entries": [
             {
               "hn": 1,
-              "pop": 8,
-              "odds": 20.7,
+              "pop": 7,
+              "odds": 22.4,
               "weight": 423,
               "weightDiff": 5,
               "pos": null,
@@ -2706,8 +3002,8 @@
             },
             {
               "hn": 2,
-              "pop": 5,
-              "odds": 11.3,
+              "pop": 3,
+              "odds": 7.7,
               "weight": 476,
               "weightDiff": -8,
               "pos": null,
@@ -2718,8 +3014,8 @@
             },
             {
               "hn": 3,
-              "pop": 10,
-              "odds": 37.4,
+              "pop": 9,
+              "odds": 99.1,
               "weight": 504,
               "weightDiff": 12,
               "pos": null,
@@ -2730,8 +3026,8 @@
             },
             {
               "hn": 4,
-              "pop": 9,
-              "odds": 27.6,
+              "pop": 11,
+              "odds": 148.5,
               "weight": 468,
               "weightDiff": -4,
               "pos": null,
@@ -2742,8 +3038,8 @@
             },
             {
               "hn": 5,
-              "pop": 3,
-              "odds": 8.8,
+              "pop": 6,
+              "odds": 11.2,
               "weight": 479,
               "weightDiff": -7,
               "pos": null,
@@ -2755,19 +3051,19 @@
             {
               "hn": 6,
               "pop": 1,
-              "odds": 2.1,
+              "odds": 1.8,
               "weight": 494,
               "weightDiff": -3,
-              "pos": null,
-              "jockey": "2.1",
+              "pos": 1,
+              "jockey": "1.8",
               "sire": "ドレフォン",
               "broodmareSire": "Giant's Causeway",
               "trainer": "高月賢"
             },
             {
               "hn": 7,
-              "pop": 11,
-              "odds": 55.9,
+              "pop": 10,
+              "odds": 142.7,
               "weight": 419,
               "weightDiff": -7,
               "pos": null,
@@ -2778,12 +3074,12 @@
             },
             {
               "hn": 8,
-              "pop": 7,
-              "odds": 15.4,
+              "pop": 8,
+              "odds": 47.7,
               "weight": 431,
               "weightDiff": 6,
               "pos": null,
-              "jockey": "15.4",
+              "jockey": "47.7",
               "sire": "ホッコータルマエ",
               "broodmareSire": "ヨハネスブルグ",
               "trainer": "山田質"
@@ -2791,10 +3087,10 @@
             {
               "hn": 9,
               "pop": 2,
-              "odds": 5.2,
+              "odds": 5.0,
               "weight": 439,
               "weightDiff": -5,
-              "pos": null,
+              "pos": 2,
               "jockey": "古岡勇",
               "sire": "ルヴァンスレーヴ",
               "broodmareSire": "ゴールドアリュール",
@@ -2803,11 +3099,11 @@
             {
               "hn": 10,
               "pop": 12,
-              "odds": 73.6,
+              "odds": 341.5,
               "weight": 395,
               "weightDiff": -2,
               "pos": null,
-              "jockey": "73.6",
+              "jockey": "341.5",
               "sire": "シルバーステート",
               "broodmareSire": "Bernardini",
               "trainer": "武井和"
@@ -2815,10 +3111,10 @@
             {
               "hn": 11,
               "pop": 4,
-              "odds": 10.0,
+              "odds": 9.1,
               "weight": 468,
               "weightDiff": -2,
-              "pos": null,
+              "pos": 3,
               "jockey": "佐野遥",
               "sire": "アポロケンタッキー",
               "broodmareSire": "ディープブリランテ",
@@ -2826,12 +3122,12 @@
             },
             {
               "hn": 12,
-              "pop": 6,
-              "odds": 11.9,
+              "pop": 5,
+              "odds": 10.9,
               "weight": 444,
               "weightDiff": -6,
               "pos": null,
-              "jockey": "11.9",
+              "jockey": "10.9",
               "sire": "サートゥルナーリア",
               "broodmareSire": "Ghostzapper",
               "trainer": "河津裕"
@@ -2841,7 +3137,41 @@
           "weather": "晴",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "180円",
+                "payout": 1
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "110円",
+                "payout": 1
+              },
+              {
+                "horses": "130円",
+                "payout": 2
+              },
+              {
+                "horses": "190円",
+                "payout": 4
+              },
+              {
+                "horses": "440円",
+                "payout": 2
+              },
+              {
+                "horses": "460円",
+                "payout": 1
+              },
+              {
+                "horses": "600円",
+                "payout": 2
+              }
+            ]
+          }
         },
         {
           "raceNo": 8,
@@ -2849,9 +3179,9 @@
             {
               "hn": 1,
               "pop": 10,
-              "odds": 23.0,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 67.0,
+              "weight": 440,
+              "weightDiff": -5,
               "pos": null,
               "jockey": "古岡勇",
               "sire": "リオンディーズ",
@@ -2861,9 +3191,9 @@
             {
               "hn": 2,
               "pop": 14,
-              "odds": 79.7,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 259.2,
+              "weight": 534,
+              "weightDiff": -1,
               "pos": null,
               "jockey": "中越琉",
               "sire": "リアルインパクト",
@@ -2872,11 +3202,11 @@
             },
             {
               "hn": 3,
-              "pop": 3,
-              "odds": 7.1,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 2,
+              "odds": 3.1,
+              "weight": 506,
+              "weightDiff": -18,
+              "pos": 1,
               "jockey": "佐野遥",
               "sire": "リオンディーズ",
               "broodmareSire": "クロフネ",
@@ -2885,20 +3215,20 @@
             {
               "hn": 4,
               "pop": 11,
-              "odds": 40.1,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 88.1,
+              "weight": 546,
+              "weightDiff": -7,
               "pos": null,
-              "jockey": "40.1",
+              "jockey": "88.1",
               "sire": "デクラレーションオブウォー",
               "broodmareSire": "サウスヴィグラス",
               "trainer": "山田質"
             },
             {
               "hn": 5,
-              "pop": 13,
-              "odds": 56.8,
-              "weight": null,
+              "pop": 12,
+              "odds": 159.1,
+              "weight": 506,
               "weightDiff": null,
               "pos": null,
               "jockey": "加藤雄",
@@ -2908,22 +3238,22 @@
             },
             {
               "hn": 6,
-              "pop": 8,
-              "odds": 19.6,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 18.6,
+              "weight": 481,
+              "weightDiff": 4,
               "pos": null,
-              "jockey": "19.6",
+              "jockey": "18.6",
               "sire": "ルーラーシップ",
               "broodmareSire": "ディープインパクト",
               "trainer": "内田勝"
             },
             {
               "hn": 7,
-              "pop": 12,
-              "odds": 52.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 13,
+              "odds": 234.3,
+              "weight": 556,
+              "weightDiff": 1,
               "pos": null,
               "jockey": "池谷匠",
               "sire": "ラニ",
@@ -2932,23 +3262,23 @@
             },
             {
               "hn": 8,
-              "pop": 5,
-              "odds": 12.4,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 19.4,
+              "weight": 436,
+              "weightDiff": -13,
               "pos": null,
-              "jockey": "12.4",
+              "jockey": "19.4",
               "sire": "ロゴタイプ",
               "broodmareSire": "タイキシャトル",
               "trainer": "高月賢"
             },
             {
               "hn": 9,
-              "pop": 6,
-              "odds": 16.5,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 5,
+              "odds": 16.1,
+              "weight": 497,
+              "weightDiff": -1,
+              "pos": 2,
               "jockey": "岡村健",
               "sire": "キタサンブラック",
               "broodmareSire": "ウォーエンブレム",
@@ -2956,22 +3286,22 @@
             },
             {
               "hn": 10,
-              "pop": 2,
-              "odds": 4.1,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 1,
+              "odds": 2.7,
+              "weight": 530,
+              "weightDiff": -4,
               "pos": null,
-              "jockey": "4.1",
+              "jockey": "2.7",
               "sire": "アルアイン",
               "broodmareSire": "Lope de Vega",
               "trainer": "高月賢"
             },
             {
               "hn": 11,
-              "pop": 7,
-              "odds": 18.3,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 13.3,
+              "weight": 475,
+              "weightDiff": 3,
               "pos": null,
               "jockey": "野畑凌",
               "sire": "サトノクラウン",
@@ -2980,22 +3310,22 @@
             },
             {
               "hn": 12,
-              "pop": 9,
-              "odds": 20.3,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 18.3,
+              "weight": 427,
+              "weightDiff": -7,
               "pos": null,
-              "jockey": "20.3",
+              "jockey": "18.3",
               "sire": "サンダースノー",
               "broodmareSire": "クロフネ",
               "trainer": "甲田悟"
             },
             {
               "hn": 13,
-              "pop": 1,
-              "odds": 2.7,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 28.6,
+              "weight": 440,
+              "weightDiff": 14,
               "pos": null,
               "jockey": "木間龍",
               "sire": "ワールドエース",
@@ -3004,12 +3334,12 @@
             },
             {
               "hn": 14,
-              "pop": 4,
-              "odds": 9.9,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "9.9",
+              "pop": 3,
+              "odds": 5.0,
+              "weight": 501,
+              "weightDiff": -7,
+              "pos": 3,
+              "jockey": "5.0",
               "sire": "リアルインパクト",
               "broodmareSire": "ホワイトマズル",
               "trainer": "高橋宏"
@@ -3019,17 +3349,51 @@
           "weather": "晴",
           "distance": 1500,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "310円",
+                "payout": 2
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "150円",
+                "payout": 2
+              },
+              {
+                "horses": "360円",
+                "payout": 8
+              },
+              {
+                "horses": "170円",
+                "payout": 3
+              },
+              {
+                "horses": "450円",
+                "payout": 1
+              },
+              {
+                "horses": "2,150円",
+                "payout": 8
+              },
+              {
+                "horses": "880円",
+                "payout": 2
+              }
+            ]
+          }
         },
         {
           "raceNo": 9,
           "entries": [
             {
               "hn": 1,
-              "pop": 2,
-              "odds": 5.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 3,
+              "odds": 5.1,
+              "weight": 478,
+              "weightDiff": 4,
               "pos": null,
               "jockey": "御神訓",
               "sire": "バンブーエール",
@@ -3038,10 +3402,10 @@
             },
             {
               "hn": 2,
-              "pop": 11,
-              "odds": 30.9,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 80.5,
+              "weight": 452,
+              "weightDiff": 7,
               "pos": null,
               "jockey": "本田紀",
               "sire": "ベンバトル",
@@ -3051,10 +3415,10 @@
             {
               "hn": 3,
               "pop": 6,
-              "odds": 14.3,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "odds": 21.1,
+              "weight": 432,
+              "weightDiff": -3,
+              "pos": 1,
               "jockey": "張田昂",
               "sire": "ビッグアーサー",
               "broodmareSire": "ステイゴールド",
@@ -3062,11 +3426,11 @@
             },
             {
               "hn": 4,
-              "pop": 8,
-              "odds": 19.9,
-              "weight": null,
+              "pop": 7,
+              "odds": 30.2,
+              "weight": 511,
               "weightDiff": null,
-              "pos": null,
+              "pos": 3,
               "jockey": "佐野遥",
               "sire": "トゥザグローリー",
               "broodmareSire": "カジノドライヴ",
@@ -3074,10 +3438,10 @@
             },
             {
               "hn": 5,
-              "pop": 3,
-              "odds": 7.9,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 14.0,
+              "weight": 486,
+              "weightDiff": -9,
               "pos": null,
               "jockey": "矢野貴",
               "sire": "ベンバトル",
@@ -3086,22 +3450,22 @@
             },
             {
               "hn": 6,
-              "pop": 5,
-              "odds": 8.9,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 6.0,
+              "weight": 451,
+              "weightDiff": -8,
               "pos": null,
-              "jockey": "8.9",
+              "jockey": "6.0",
               "sire": "サンダースノー",
               "broodmareSire": "More Than Ready",
               "trainer": "田邊陽"
             },
             {
               "hn": 7,
-              "pop": 10,
-              "odds": 25.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 65.3,
+              "weight": 518,
+              "weightDiff": 3,
               "pos": null,
               "jockey": "伊藤裕",
               "sire": "モーニン",
@@ -3110,12 +3474,12 @@
             },
             {
               "hn": 8,
-              "pop": 9,
-              "odds": 20.1,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 49.9,
+              "weight": 442,
+              "weightDiff": -6,
               "pos": null,
-              "jockey": "20.1",
+              "jockey": "49.9",
               "sire": "ミスターメロディ",
               "broodmareSire": "Bluegrass Cat",
               "trainer": "古澤悟"
@@ -3123,9 +3487,9 @@
             {
               "hn": 9,
               "pop": 12,
-              "odds": 66.0,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 86.3,
+              "weight": 498,
+              "weightDiff": 2,
               "pos": null,
               "jockey": "櫻井光",
               "sire": "タワーオブロンドン",
@@ -3134,22 +3498,22 @@
             },
             {
               "hn": 10,
-              "pop": 7,
-              "odds": 16.4,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 11,
+              "odds": 84.0,
+              "weight": 418,
+              "weightDiff": 5,
               "pos": null,
-              "jockey": "16.4",
+              "jockey": "84.0",
               "sire": "レッドベルジュール",
               "broodmareSire": "カジノドライヴ",
               "trainer": "八木喜"
             },
             {
               "hn": 11,
-              "pop": 4,
-              "odds": 8.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 2,
+              "odds": 5.1,
+              "weight": 496,
+              "weightDiff": 4,
               "pos": null,
               "jockey": "野畑凌",
               "sire": "ディスクリートキャット",
@@ -3159,11 +3523,11 @@
             {
               "hn": 12,
               "pop": 1,
-              "odds": 2.5,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "2.5",
+              "odds": 2.1,
+              "weight": 446,
+              "weightDiff": 1,
+              "pos": 2,
+              "jockey": "2.1",
               "sire": "パドトロワ",
               "broodmareSire": "キンシャサノキセキ",
               "trainer": "佐々仁"
@@ -3173,18 +3537,52 @@
           "weather": "晴",
           "distance": 900,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "2,110円",
+                "payout": 6
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "310円",
+                "payout": 5
+              },
+              {
+                "horses": "120円",
+                "payout": 1
+              },
+              {
+                "horses": "450円",
+                "payout": 7
+              },
+              {
+                "horses": "1,340円",
+                "payout": 5
+              },
+              {
+                "horses": "1,870円",
+                "payout": 7
+              },
+              {
+                "horses": "2,910円",
+                "payout": 11
+              }
+            ]
+          }
         },
         {
           "raceNo": 10,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 3.2,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 3,
+              "odds": 4.2,
+              "weight": 424,
+              "weightDiff": -9,
+              "pos": 3,
               "jockey": "増田充",
               "sire": "ニューイヤーズデイ",
               "broodmareSire": "ワイルドラッシュ",
@@ -3192,11 +3590,11 @@
             },
             {
               "hn": 2,
-              "pop": 3,
-              "odds": 4.9,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 1,
+              "odds": 2.9,
+              "weight": 455,
+              "weightDiff": 7,
+              "pos": 2,
               "jockey": "矢野貴",
               "sire": "バンドワゴン",
               "broodmareSire": "フジキセキ",
@@ -3205,9 +3603,9 @@
             {
               "hn": 3,
               "pop": 14,
-              "odds": 53.1,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 182.5,
+              "weight": 463,
+              "weightDiff": -1,
               "pos": null,
               "jockey": "中越琉",
               "sire": "ディーマジェスティ",
@@ -3216,23 +3614,23 @@
             },
             {
               "hn": 4,
-              "pop": 6,
-              "odds": 14.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 20.3,
+              "weight": 471,
+              "weightDiff": -3,
               "pos": null,
-              "jockey": "14.0",
+              "jockey": "20.3",
               "sire": "ビーチパトロール",
               "broodmareSire": "ディープインパクト",
               "trainer": "久保秀"
             },
             {
               "hn": 5,
-              "pop": 5,
-              "odds": 13.0,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 2,
+              "odds": 3.5,
+              "weight": 520,
+              "weightDiff": -2,
+              "pos": 1,
               "jockey": "和田譲",
               "sire": "モーニン",
               "broodmareSire": "ゴールドアリュール",
@@ -3240,22 +3638,22 @@
             },
             {
               "hn": 6,
-              "pop": 8,
-              "odds": 20.6,
-              "weight": null,
+              "pop": 4,
+              "odds": 11.1,
+              "weight": 466,
               "weightDiff": null,
               "pos": null,
-              "jockey": "20.6",
+              "jockey": "11.1",
               "sire": "レッドファルクス",
               "broodmareSire": "フレンチデピュティ",
               "trainer": "山崎誠"
             },
             {
               "hn": 7,
-              "pop": 10,
-              "odds": 27.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 25.3,
+              "weight": 469,
+              "weightDiff": -4,
               "pos": null,
               "jockey": "佐野遥",
               "sire": "ハービンジャー",
@@ -3264,22 +3662,22 @@
             },
             {
               "hn": 8,
-              "pop": 4,
-              "odds": 12.9,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 14.8,
+              "weight": 467,
+              "weightDiff": 1,
               "pos": null,
-              "jockey": "12.9",
+              "jockey": "14.8",
               "sire": "マインドユアビスケッツ",
               "broodmareSire": "ディープインパクト",
               "trainer": "高月賢"
             },
             {
               "hn": 9,
-              "pop": 7,
-              "odds": 18.9,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 44.2,
+              "weight": 439,
+              "weightDiff": -2,
               "pos": null,
               "jockey": "新原周",
               "sire": "ダンカーク",
@@ -3288,12 +3686,12 @@
             },
             {
               "hn": 10,
-              "pop": 13,
-              "odds": 48.1,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 12,
+              "odds": 95.9,
+              "weight": 473,
+              "weightDiff": 1,
               "pos": null,
-              "jockey": "48.1",
+              "jockey": "95.9",
               "sire": "コパノリッキー",
               "broodmareSire": "マンハッタンカフェ",
               "trainer": "佐藤博"
@@ -3301,9 +3699,9 @@
             {
               "hn": 11,
               "pop": 9,
-              "odds": 21.1,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 39.2,
+              "weight": 461,
+              "weightDiff": -1,
               "pos": null,
               "jockey": "笹川翼",
               "sire": "エンパイアペガサス",
@@ -3313,21 +3711,21 @@
             {
               "hn": 12,
               "pop": 11,
-              "odds": 27.2,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 74.8,
+              "weight": 528,
+              "weightDiff": 8,
               "pos": null,
-              "jockey": "27.2",
+              "jockey": "74.8",
               "sire": "ダノンバラード",
               "broodmareSire": "マイネルラヴ",
               "trainer": "河津裕"
             },
             {
               "hn": 13,
-              "pop": 2,
-              "odds": 4.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 14.0,
+              "weight": 509,
+              "weightDiff": -6,
               "pos": null,
               "jockey": "町田直",
               "sire": "インディチャンプ",
@@ -3336,12 +3734,12 @@
             },
             {
               "hn": 14,
-              "pop": 12,
-              "odds": 46.6,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 13,
+              "odds": 125.5,
+              "weight": 515,
+              "weightDiff": -7,
               "pos": null,
-              "jockey": "46.6",
+              "jockey": "125.5",
               "sire": "エスポワールシチー",
               "broodmareSire": "アグネスデジタル",
               "trainer": "矢野義"
@@ -3351,16 +3749,50 @@
           "weather": "晴",
           "distance": 1500,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "350円",
+                "payout": 2
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "140円",
+                "payout": 2
+              },
+              {
+                "horses": "150円",
+                "payout": 3
+              },
+              {
+                "horses": "140円",
+                "payout": 1
+              },
+              {
+                "horses": "830円",
+                "payout": 2
+              },
+              {
+                "horses": "980円",
+                "payout": 3
+              },
+              {
+                "horses": "1,470円",
+                "payout": 4
+              }
+            ]
+          }
         },
         {
           "raceNo": 11,
           "entries": [
             {
               "hn": 1,
-              "pop": 9,
-              "odds": 36.2,
-              "weight": null,
+              "pop": 10,
+              "odds": 73.1,
+              "weight": 493,
               "weightDiff": null,
               "pos": null,
               "jockey": "古岡勇",
@@ -3371,10 +3803,10 @@
             {
               "hn": 2,
               "pop": 3,
-              "odds": 4.1,
-              "weight": null,
+              "odds": 5.2,
+              "weight": 467,
               "weightDiff": null,
-              "pos": null,
+              "pos": 1,
               "jockey": "笹川翼",
               "sire": "ヘニーヒューズ",
               "broodmareSire": "ステイゴールド",
@@ -3382,10 +3814,10 @@
             },
             {
               "hn": 3,
-              "pop": 2,
-              "odds": 3.9,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 1,
+              "odds": 2.7,
+              "weight": 501,
+              "weightDiff": 3,
               "pos": null,
               "jockey": "吉原寛",
               "sire": "ロゴタイプ",
@@ -3395,9 +3827,9 @@
             {
               "hn": 4,
               "pop": 6,
-              "odds": 15.3,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 12.2,
+              "weight": 486,
+              "weightDiff": 4,
               "pos": null,
               "jockey": "御神訓",
               "sire": "ロゴタイプ",
@@ -3406,11 +3838,11 @@
             },
             {
               "hn": 5,
-              "pop": 5,
-              "odds": 8.6,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 4,
+              "odds": 9.4,
+              "weight": 476,
+              "weightDiff": -1,
+              "pos": 3,
               "jockey": "本橋孝",
               "sire": "シニスターミニスター",
               "broodmareSire": "キングカメハメハ",
@@ -3418,22 +3850,22 @@
             },
             {
               "hn": 6,
-              "pop": 1,
-              "odds": 3.6,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 2,
+              "odds": 3.3,
+              "weight": 514,
+              "weightDiff": 4,
               "pos": null,
-              "jockey": "3.6",
+              "jockey": "3.3",
               "sire": "モズアスコット",
               "broodmareSire": "ネオユニヴァース",
               "trainer": "鈴木義"
             },
             {
               "hn": 7,
-              "pop": 10,
-              "odds": 42.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 63.0,
+              "weight": 519,
+              "weightDiff": -15,
               "pos": null,
               "jockey": "佐野遥",
               "sire": "シルバーステート",
@@ -3442,23 +3874,23 @@
             },
             {
               "hn": 8,
-              "pop": 4,
-              "odds": 7.6,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 11.7,
+              "weight": 534,
+              "weightDiff": -2,
               "pos": null,
-              "jockey": "7.6",
+              "jockey": "11.7",
               "sire": "キタサンブラック",
               "broodmareSire": "ノヴェリスト",
               "trainer": "内田勝"
             },
             {
               "hn": 9,
-              "pop": 7,
-              "odds": 19.4,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 8,
+              "odds": 28.1,
+              "weight": 478,
+              "weightDiff": 3,
+              "pos": 2,
               "jockey": "落合玄",
               "sire": "ベストウォーリア",
               "broodmareSire": "カジノドライヴ",
@@ -3467,11 +3899,11 @@
             {
               "hn": 10,
               "pop": 12,
-              "odds": 129.9,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 305.8,
+              "weight": 546,
+              "weightDiff": 9,
               "pos": null,
-              "jockey": "129.9",
+              "jockey": "305.8",
               "sire": "マジェスティックウォリアー",
               "broodmareSire": "デヒア",
               "trainer": "今野忠"
@@ -3479,9 +3911,9 @@
             {
               "hn": 11,
               "pop": 7,
-              "odds": 19.4,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 22.3,
+              "weight": 472,
+              "weightDiff": -4,
               "pos": null,
               "jockey": "石川倭",
               "sire": "ホッコータルマエ",
@@ -3491,11 +3923,11 @@
             {
               "hn": 12,
               "pop": 11,
-              "odds": 99.4,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 233.2,
+              "weight": 480,
+              "weightDiff": 2,
               "pos": null,
-              "jockey": "99.4",
+              "jockey": "233.2",
               "sire": "ワールドエース",
               "broodmareSire": "Oasis Dream",
               "trainer": "内田勝"
@@ -3505,17 +3937,51 @@
           "weather": "晴",
           "distance": 1600,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "520円",
+                "payout": 3
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "200円",
+                "payout": 3
+              },
+              {
+                "horses": "460円",
+                "payout": 8
+              },
+              {
+                "horses": "220円",
+                "payout": 4
+              },
+              {
+                "horses": "4,640円",
+                "payout": 16
+              },
+              {
+                "horses": "5,280円",
+                "payout": 21
+              },
+              {
+                "horses": "7,430円",
+                "payout": 26
+              }
+            ]
+          }
         },
         {
           "raceNo": 12,
           "entries": [
             {
               "hn": 1,
-              "pop": 9,
-              "odds": 16.6,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 7.1,
+              "weight": 521,
+              "weightDiff": -6,
               "pos": null,
               "jockey": "石川倭",
               "sire": "ゴールドシップ",
@@ -3524,9 +3990,9 @@
             },
             {
               "hn": 2,
-              "pop": 4,
-              "odds": 8.4,
-              "weight": null,
+              "pop": 2,
+              "odds": 4.0,
+              "weight": 476,
               "weightDiff": null,
               "pos": null,
               "jockey": "町田直",
@@ -3536,10 +4002,10 @@
             },
             {
               "hn": 3,
-              "pop": 7,
-              "odds": 12.7,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 9.0,
+              "weight": 387,
+              "weightDiff": 4,
               "pos": null,
               "jockey": "本橋孝",
               "sire": "アドマイヤマーズ",
@@ -3548,22 +4014,22 @@
             },
             {
               "hn": 4,
-              "pop": 11,
-              "odds": 21.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 13.5,
+              "weight": 487,
+              "weightDiff": -6,
               "pos": null,
-              "jockey": "21.5",
+              "jockey": "13.5",
               "sire": "アドマイヤマーズ",
               "broodmareSire": "フジキセキ",
               "trainer": "高月賢"
             },
             {
               "hn": 5,
-              "pop": 12,
-              "odds": 22.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 37.4,
+              "weight": 467,
+              "weightDiff": -3,
               "pos": null,
               "jockey": "篠谷葵",
               "sire": "キンシャサノキセキ",
@@ -3572,23 +4038,23 @@
             },
             {
               "hn": 6,
-              "pop": 13,
-              "odds": 25.4,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 14,
+              "odds": 125.8,
+              "weight": 527,
+              "weightDiff": -3,
               "pos": null,
-              "jockey": "25.4",
+              "jockey": "125.8",
               "sire": "キタサンブラック",
               "broodmareSire": "マヤノトップガン",
               "trainer": "村田順"
             },
             {
               "hn": 7,
-              "pop": 14,
-              "odds": 25.9,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 8,
+              "odds": 22.2,
+              "weight": 472,
+              "weightDiff": -3,
+              "pos": 1,
               "jockey": "新原周",
               "sire": "ワールドエース",
               "broodmareSire": "Redoute's Choice",
@@ -3596,23 +4062,23 @@
             },
             {
               "hn": 8,
-              "pop": 10,
-              "odds": 21.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 23.5,
+              "weight": 507,
+              "weightDiff": -2,
               "pos": null,
-              "jockey": "21.0",
+              "jockey": "23.5",
               "sire": "マジェスティックウォリアー",
               "broodmareSire": "ゴールドアリュール",
               "trainer": "山田質"
             },
             {
               "hn": 9,
-              "pop": 2,
-              "odds": 5.7,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 1,
+              "odds": 3.8,
+              "weight": 491,
+              "weightDiff": -2,
+              "pos": 3,
               "jockey": "和田譲",
               "sire": "ヴァンセンヌ",
               "broodmareSire": "シンボリクリスエス",
@@ -3620,22 +4086,22 @@
             },
             {
               "hn": 10,
-              "pop": 5,
-              "odds": 9.8,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 17.2,
+              "weight": 474,
+              "weightDiff": -6,
               "pos": null,
-              "jockey": "9.8",
+              "jockey": "17.2",
               "sire": "タワーオブロンドン",
               "broodmareSire": "アグネスデジタル",
               "trainer": "古澤悟"
             },
             {
               "hn": 11,
-              "pop": 8,
-              "odds": 15.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 11,
+              "odds": 42.5,
+              "weight": 493,
+              "weightDiff": -6,
               "pos": null,
               "jockey": "御神訓",
               "sire": "リオンリオン",
@@ -3644,23 +4110,23 @@
             },
             {
               "hn": 12,
-              "pop": 6,
-              "odds": 10.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 13,
+              "odds": 69.4,
+              "weight": 477,
+              "weightDiff": 2,
               "pos": null,
-              "jockey": "10.2",
+              "jockey": "69.4",
               "sire": "ディープブリランテ",
               "broodmareSire": "エンパイアメーカー",
               "trainer": "秋山直"
             },
             {
               "hn": 13,
-              "pop": 3,
-              "odds": 7.2,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 12,
+              "odds": 58.8,
+              "weight": 474,
+              "weightDiff": -8,
+              "pos": 2,
               "jockey": "伊藤裕",
               "sire": "ハービンジャー",
               "broodmareSire": "ディープインパクト",
@@ -3668,12 +4134,12 @@
             },
             {
               "hn": 14,
-              "pop": 1,
-              "odds": 5.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 3,
+              "odds": 5.4,
+              "weight": 520,
+              "weightDiff": -6,
               "pos": null,
-              "jockey": "5.0",
+              "jockey": "5.4",
               "sire": "アジアエクスプレス",
               "broodmareSire": "ファスリエフ",
               "trainer": "平田正"
@@ -3683,7 +4149,41 @@
           "weather": "晴",
           "distance": 2000,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "2,220円",
+                "payout": 8
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "470円",
+                "payout": 9
+              },
+              {
+                "horses": "1,020円",
+                "payout": 12
+              },
+              {
+                "horses": "210円",
+                "payout": 2
+              },
+              {
+                "horses": "2,270円",
+                "payout": 11
+              },
+              {
+                "horses": "31,520円",
+                "payout": 65
+              },
+              {
+                "horses": "4,950円",
+                "payout": 23
+              }
+            ]
+          }
         }
       ]
     },
@@ -3819,7 +4319,7 @@
           "weather": "晴",
           "distance": 1700,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00",
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
           "payouts": {
             "単勝": [
               {
@@ -3991,7 +4491,7 @@
           "weather": "晴",
           "distance": 1500,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00",
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
           "payouts": {
             "単勝": [
               {
@@ -4068,7 +4568,7 @@
               "odds": 16.0,
               "weight": 480,
               "weightDiff": -2,
-              "pos": null,
+              "pos": 2,
               "jockey": "柿原翔",
               "sire": "タイセイレジェンド",
               "broodmareSire": "カネヒキリ",
@@ -4104,7 +4604,7 @@
               "odds": 48.2,
               "weight": 415,
               "weightDiff": 2,
-              "pos": null,
+              "pos": 3,
               "jockey": "48.2",
               "sire": "リッチーリッチー",
               "broodmareSire": "New Approach",
@@ -4128,7 +4628,7 @@
               "odds": 2.8,
               "weight": 421,
               "weightDiff": 17,
-              "pos": null,
+              "pos": 1,
               "jockey": "2.8",
               "sire": "ビーチパトロール",
               "broodmareSire": "ストリートセンス",
@@ -4163,7 +4663,37 @@
           "weather": "晴",
           "distance": 920,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "280円",
+                "payout": 2
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "160円",
+                "payout": 2
+              },
+              {
+                "horses": "270円",
+                "payout": 5
+              },
+              {
+                "horses": "470円",
+                "payout": 6
+              },
+              {
+                "horses": "1,700円",
+                "payout": 6
+              },
+              {
+                "horses": "2,090円",
+                "payout": 8
+              }
+            ]
+          }
         },
         {
           "raceNo": 4,
@@ -4171,10 +4701,10 @@
             {
               "hn": 1,
               "pop": 2,
-              "odds": 4.1,
+              "odds": 4.5,
               "weight": 441,
               "weightDiff": -2,
-              "pos": null,
+              "pos": 2,
               "jockey": "塚本征",
               "sire": "ロジャーバローズ",
               "broodmareSire": "クロフネ",
@@ -4182,8 +4712,8 @@
             },
             {
               "hn": 2,
-              "pop": 9,
-              "odds": 28.3,
+              "pop": 10,
+              "odds": 178.2,
               "weight": 403,
               "weightDiff": null,
               "pos": null,
@@ -4195,7 +4725,7 @@
             {
               "hn": 3,
               "pop": 4,
-              "odds": 7.0,
+              "odds": 8.7,
               "weight": 472,
               "weightDiff": -5,
               "pos": null,
@@ -4206,8 +4736,8 @@
             },
             {
               "hn": 4,
-              "pop": 3,
-              "odds": 6.3,
+              "pop": 1,
+              "odds": 1.8,
               "weight": 470,
               "weightDiff": -3,
               "pos": null,
@@ -4218,8 +4748,8 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 4.0,
+              "pop": 3,
+              "odds": 6.8,
               "weight": 462,
               "weightDiff": 8,
               "pos": null,
@@ -4231,7 +4761,7 @@
             {
               "hn": 6,
               "pop": 11,
-              "odds": 69.2,
+              "odds": 372.0,
               "weight": 424,
               "weightDiff": -1,
               "pos": null,
@@ -4242,20 +4772,20 @@
             },
             {
               "hn": 7,
-              "pop": 5,
-              "odds": 7.2,
+              "pop": 6,
+              "odds": 12.8,
               "weight": 477,
               "weightDiff": 1,
-              "pos": null,
-              "jockey": "7.2",
+              "pos": 1,
+              "jockey": "12.8",
               "sire": "マカヒキ",
               "broodmareSire": "ルーラーシップ",
               "trainer": "藤ケ人"
             },
             {
               "hn": 8,
-              "pop": 6,
-              "odds": 7.3,
+              "pop": 7,
+              "odds": 42.1,
               "weight": 432,
               "weightDiff": 2,
               "pos": null,
@@ -4267,22 +4797,22 @@
             {
               "hn": 9,
               "pop": 8,
-              "odds": 21.7,
+              "odds": 59.5,
               "weight": 435,
               "weightDiff": 1,
               "pos": null,
-              "jockey": "21.7",
+              "jockey": "59.5",
               "sire": "マカヒキ",
               "broodmareSire": "エピファネイア",
               "trainer": "井手慎"
             },
             {
               "hn": 10,
-              "pop": 7,
-              "odds": 14.1,
+              "pop": 5,
+              "odds": 9.6,
               "weight": 430,
               "weightDiff": 2,
-              "pos": null,
+              "pos": 3,
               "jockey": "木之葵",
               "sire": "マカヒキ",
               "broodmareSire": "ネオユニヴァース",
@@ -4290,12 +4820,12 @@
             },
             {
               "hn": 11,
-              "pop": 10,
-              "odds": 39.5,
+              "pop": 9,
+              "odds": 109.7,
               "weight": 446,
               "weightDiff": 6,
               "pos": null,
-              "jockey": "39.5",
+              "jockey": "109.7",
               "sire": "アルアイン",
               "broodmareSire": "Dansili",
               "trainer": "竹下太"
@@ -4305,7 +4835,37 @@
           "weather": "晴",
           "distance": 1500,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "1,280円",
+                "payout": 6
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "220円",
+                "payout": 6
+              },
+              {
+                "horses": "140円",
+                "payout": 1
+              },
+              {
+                "horses": "170円",
+                "payout": 3
+              },
+              {
+                "horses": "3,050円",
+                "payout": 15
+              },
+              {
+                "horses": "2,490円",
+                "payout": 12
+              }
+            ]
+          }
         },
         {
           "raceNo": 5,
@@ -4313,10 +4873,10 @@
             {
               "hn": 1,
               "pop": 3,
-              "odds": 5.3,
-              "weight": null,
+              "odds": 3.6,
+              "weight": 439,
               "weightDiff": null,
-              "pos": null,
+              "pos": 1,
               "jockey": "小笠羚",
               "sire": "レイデオロ",
               "broodmareSire": "ハーツクライ",
@@ -4325,9 +4885,9 @@
             {
               "hn": 2,
               "pop": 9,
-              "odds": 56.5,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 133.1,
+              "weight": 484,
+              "weightDiff": 2,
               "pos": null,
               "jockey": "丹羽克",
               "sire": "スワーヴリチャード",
@@ -4336,10 +4896,10 @@
             },
             {
               "hn": 3,
-              "pop": 7,
-              "odds": 25.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 15.2,
+              "weight": 458,
+              "weightDiff": -5,
               "pos": null,
               "jockey": "近藤颯",
               "sire": "ジャスタウェイ",
@@ -4348,10 +4908,10 @@
             },
             {
               "hn": 4,
-              "pop": 4,
-              "odds": 9.1,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 28.5,
+              "weight": 401,
+              "weightDiff": -2,
               "pos": null,
               "jockey": "細川智",
               "sire": "リアルスティール",
@@ -4360,10 +4920,10 @@
             },
             {
               "hn": 5,
-              "pop": 2,
-              "odds": 4.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 1,
+              "odds": 2.6,
+              "weight": 465,
+              "weightDiff": -4,
               "pos": null,
               "jockey": "今井貴",
               "sire": "ルヴァンスレーヴ",
@@ -4373,9 +4933,9 @@
             {
               "hn": 6,
               "pop": 8,
-              "odds": 42.9,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 54.7,
+              "weight": 426,
+              "weightDiff": -3,
               "pos": null,
               "jockey": "加藤利",
               "sire": "アルアイン",
@@ -4384,12 +4944,12 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 2.2,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "2.2",
+              "pop": 4,
+              "odds": 13.6,
+              "weight": 469,
+              "weightDiff": -4,
+              "pos": 3,
+              "jockey": "13.6",
               "sire": "ポエティックフレア",
               "broodmareSire": "ファルブラヴ",
               "trainer": "横井将"
@@ -4397,9 +4957,9 @@
             {
               "hn": 8,
               "pop": 6,
-              "odds": 16.5,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 23.4,
+              "weight": 447,
+              "weightDiff": -1,
               "pos": null,
               "jockey": "加藤聡",
               "sire": "ロジャーバローズ",
@@ -4408,12 +4968,12 @@
             },
             {
               "hn": 9,
-              "pop": 5,
-              "odds": 10.0,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "10.0",
+              "pop": 2,
+              "odds": 2.9,
+              "weight": 468,
+              "weightDiff": 2,
+              "pos": 2,
+              "jockey": "2.9",
               "sire": "マクフィ",
               "broodmareSire": "マンハッタンカフェ",
               "trainer": "服部功"
@@ -4421,9 +4981,9 @@
             {
               "hn": 10,
               "pop": 10,
-              "odds": 67.1,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 184.2,
+              "weight": 486,
+              "weightDiff": -3,
               "pos": null,
               "jockey": "大畑雅",
               "sire": "ニューイヤーズデイ",
@@ -4432,12 +4992,12 @@
             },
             {
               "hn": 11,
-              "pop": 10,
-              "odds": 67.1,
-              "weight": null,
+              "pop": 11,
+              "odds": 245.1,
+              "weight": 514,
               "weightDiff": null,
               "pos": null,
-              "jockey": "67.1",
+              "jockey": "245.1",
               "sire": "ダンカーク",
               "broodmareSire": "カネヒキリ",
               "trainer": "井上哲"
@@ -4447,17 +5007,47 @@
           "weather": "晴",
           "distance": 1500,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "360円",
+                "payout": 3
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "130円",
+                "payout": 1
+              },
+              {
+                "horses": "130円",
+                "payout": 2
+              },
+              {
+                "horses": "210円",
+                "payout": 4
+              },
+              {
+                "horses": "520円",
+                "payout": 2
+              },
+              {
+                "horses": "550円",
+                "payout": 3
+              }
+            ]
+          }
         },
         {
           "raceNo": 6,
           "entries": [
             {
               "hn": 1,
-              "pop": 8,
-              "odds": 63.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 26.0,
+              "weight": 452,
+              "weightDiff": -6,
               "pos": null,
               "jockey": "近藤颯",
               "sire": "サトノクラウン",
@@ -4466,10 +5056,10 @@
             },
             {
               "hn": 2,
-              "pop": 7,
-              "odds": 35.9,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 28.9,
+              "weight": 374,
+              "weightDiff": -24,
               "pos": null,
               "jockey": "加藤聡",
               "sire": "キタサンブラック",
@@ -4478,11 +5068,11 @@
             },
             {
               "hn": 3,
-              "pop": 3,
-              "odds": 10.9,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 4,
+              "odds": 11.7,
+              "weight": 481,
+              "weightDiff": 1,
+              "pos": 3,
               "jockey": "大畑慧",
               "sire": "ハービンジャー",
               "broodmareSire": "ステイゴールド",
@@ -4490,10 +5080,10 @@
             },
             {
               "hn": 4,
-              "pop": 5,
-              "odds": 30.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 67.9,
+              "weight": 428,
+              "weightDiff": -9,
               "pos": null,
               "jockey": "大畑雅",
               "sire": "ゴールドアクター",
@@ -4502,10 +5092,10 @@
             },
             {
               "hn": 5,
-              "pop": 6,
-              "odds": 33.3,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 87.0,
+              "weight": 437,
+              "weightDiff": -1,
               "pos": null,
               "jockey": "細川智",
               "sire": "フィエールマン",
@@ -4514,10 +5104,10 @@
             },
             {
               "hn": 6,
-              "pop": 10,
-              "odds": 87.3,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 80.8,
+              "weight": 440,
+              "weightDiff": 3,
               "pos": null,
               "jockey": "柿原翔",
               "sire": "ルーラーシップ",
@@ -4527,11 +5117,11 @@
             {
               "hn": 7,
               "pop": 1,
-              "odds": 1.2,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "1.2",
+              "odds": 1.7,
+              "weight": 466,
+              "weightDiff": -3,
+              "pos": 1,
+              "jockey": "1.7",
               "sire": "キタサンブラック",
               "broodmareSire": "フォーティナイナー",
               "trainer": "角田輝"
@@ -4539,9 +5129,9 @@
             {
               "hn": 8,
               "pop": 2,
-              "odds": 6.5,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 3.4,
+              "weight": 490,
+              "weightDiff": 16,
               "pos": null,
               "jockey": "丸野勝",
               "sire": "サトノクラウン",
@@ -4550,22 +5140,22 @@
             },
             {
               "hn": 9,
-              "pop": 4,
-              "odds": 22.6,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "22.6",
+              "pop": 3,
+              "odds": 5.0,
+              "weight": 498,
+              "weightDiff": -1,
+              "pos": 2,
+              "jockey": "5.0",
               "sire": "ダノンスマッシュ",
               "broodmareSire": "メイショウサムソン",
               "trainer": "服部功"
             },
             {
               "hn": 10,
-              "pop": 11,
-              "odds": 122.3,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 321.6,
+              "weight": 455,
+              "weightDiff": 2,
               "pos": null,
               "jockey": "村上弘",
               "sire": "ファインニードル",
@@ -4574,12 +5164,12 @@
             },
             {
               "hn": 11,
-              "pop": 9,
-              "odds": 67.9,
-              "weight": null,
+              "pop": 11,
+              "odds": 343.8,
+              "weight": 461,
               "weightDiff": null,
               "pos": null,
-              "jockey": "67.9",
+              "jockey": "343.8",
               "sire": "オルフェーヴル",
               "broodmareSire": "キングズベスト",
               "trainer": "倉地学"
@@ -4589,17 +5179,47 @@
           "weather": "晴",
           "distance": 1500,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "170円",
+                "payout": 1
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "120円",
+                "payout": 1
+              },
+              {
+                "horses": "130円",
+                "payout": 2
+              },
+              {
+                "horses": "160円",
+                "payout": 4
+              },
+              {
+                "horses": "170円",
+                "payout": 1
+              },
+              {
+                "horses": "360円",
+                "payout": 2
+              }
+            ]
+          }
         },
         {
           "raceNo": 7,
           "entries": [
             {
               "hn": 1,
-              "pop": 8,
-              "odds": 31.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 249.3,
+              "weight": 453,
+              "weightDiff": 4,
               "pos": null,
               "jockey": "近藤颯",
               "sire": "ニューイヤーズデイ",
@@ -4608,10 +5228,10 @@
             },
             {
               "hn": 2,
-              "pop": 7,
-              "odds": 23.4,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 35.7,
+              "weight": 406,
+              "weightDiff": 1,
               "pos": null,
               "jockey": "今井貴",
               "sire": "サトノジェネシス",
@@ -4620,11 +5240,11 @@
             },
             {
               "hn": 3,
-              "pop": 2,
-              "odds": 2.4,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 1,
+              "odds": 1.6,
+              "weight": 516,
+              "weightDiff": -8,
+              "pos": 2,
               "jockey": "塚本征",
               "sire": "Audible",
               "broodmareSire": "Bernardini",
@@ -4632,11 +5252,11 @@
             },
             {
               "hn": 4,
-              "pop": 4,
-              "odds": 14.3,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 5,
+              "odds": 19.8,
+              "weight": 473,
+              "weightDiff": 6,
+              "pos": 3,
               "jockey": "柿原翔",
               "sire": "モズアスコット",
               "broodmareSire": "オルフェーヴル",
@@ -4644,10 +5264,10 @@
             },
             {
               "hn": 5,
-              "pop": 10,
-              "odds": 38.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 108.4,
+              "weight": 479,
+              "weightDiff": -2,
               "pos": null,
               "jockey": "阪野学",
               "sire": "スマートオーディン",
@@ -4656,10 +5276,10 @@
             },
             {
               "hn": 6,
-              "pop": 9,
-              "odds": 33.4,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 342.9,
+              "weight": 455,
+              "weightDiff": 3,
               "pos": null,
               "jockey": "加藤利",
               "sire": "コパノリッキー",
@@ -4668,22 +5288,22 @@
             },
             {
               "hn": 7,
-              "pop": 1,
-              "odds": 2.3,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "2.3",
+              "pop": 2,
+              "odds": 2.4,
+              "weight": 442,
+              "weightDiff": -6,
+              "pos": 1,
+              "jockey": "2.4",
               "sire": "マテラスカイ",
               "broodmareSire": "トーセンダンス",
               "trainer": "錦見勇"
             },
             {
               "hn": 8,
-              "pop": 6,
-              "odds": 22.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 52.5,
+              "weight": 439,
+              "weightDiff": -5,
               "pos": null,
               "jockey": "細川智",
               "sire": "オルフェーヴル",
@@ -4692,22 +5312,22 @@
             },
             {
               "hn": 9,
-              "pop": 5,
-              "odds": 21.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 3,
+              "odds": 17.1,
+              "weight": 401,
+              "weightDiff": -4,
               "pos": null,
-              "jockey": "21.2",
+              "jockey": "17.1",
               "sire": "ニューイヤーズデイ",
               "broodmareSire": "ディープインパクト",
               "trainer": "藤ケ人"
             },
             {
               "hn": 10,
-              "pop": 3,
-              "odds": 7.7,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 19.6,
+              "weight": 491,
+              "weightDiff": -4,
               "pos": null,
               "jockey": "木之葵",
               "sire": "インカンテーション",
@@ -4730,17 +5350,47 @@
           "weather": "晴",
           "distance": 1500,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "240円",
+                "payout": 2
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "130円",
+                "payout": 2
+              },
+              {
+                "horses": "100円",
+                "payout": 1
+              },
+              {
+                "horses": "170円",
+                "payout": 4
+              },
+              {
+                "horses": "210円",
+                "payout": 1
+              },
+              {
+                "horses": "210円",
+                "payout": 1
+              }
+            ]
+          }
         },
         {
           "raceNo": 8,
           "entries": [
             {
               "hn": 1,
-              "pop": 9,
-              "odds": 52.6,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 9.7,
+              "weight": 412,
+              "weightDiff": -5,
               "pos": null,
               "jockey": "丹羽克",
               "sire": "イスラボニータ",
@@ -4749,10 +5399,10 @@
             },
             {
               "hn": 2,
-              "pop": 10,
-              "odds": 109.6,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 11,
+              "odds": 215.3,
+              "weight": 414,
+              "weightDiff": -2,
               "pos": null,
               "jockey": "丸山真",
               "sire": "レッドファルクス",
@@ -4761,11 +5411,11 @@
             },
             {
               "hn": 3,
-              "pop": 3,
-              "odds": 23.5,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 5,
+              "odds": 8.7,
+              "weight": 439,
+              "weightDiff": -2,
+              "pos": 2,
               "jockey": "大畑慧",
               "sire": "エピカリス",
               "broodmareSire": "タイムパラドックス",
@@ -4773,11 +5423,11 @@
             },
             {
               "hn": 4,
-              "pop": 6,
-              "odds": 29.9,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 7,
+              "odds": 11.3,
+              "weight": 441,
+              "weightDiff": -2,
+              "pos": 1,
               "jockey": "今井貴",
               "sire": "サトノダイヤモンド",
               "broodmareSire": "フレンチデピュティ",
@@ -4785,10 +5435,10 @@
             },
             {
               "hn": 5,
-              "pop": 1,
-              "odds": 1.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 3,
+              "odds": 6.3,
+              "weight": 482,
+              "weightDiff": -2,
               "pos": null,
               "jockey": "小笠羚",
               "sire": "フィエールマン",
@@ -4798,10 +5448,10 @@
             {
               "hn": 6,
               "pop": 2,
-              "odds": 13.0,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "odds": 4.4,
+              "weight": 486,
+              "weightDiff": -5,
+              "pos": 3,
               "jockey": "村上弘",
               "sire": "リアルスティール",
               "broodmareSire": "Dutch Art",
@@ -4809,22 +5459,22 @@
             },
             {
               "hn": 7,
-              "pop": 7,
-              "odds": 36.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 19.7,
+              "weight": 421,
+              "weightDiff": -1,
               "pos": null,
-              "jockey": "36.5",
+              "jockey": "19.7",
               "sire": "サトノアラジン",
               "broodmareSire": "Rahy",
               "trainer": "榎屋充"
             },
             {
               "hn": 8,
-              "pop": 3,
-              "odds": 23.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 1,
+              "odds": 3.0,
+              "weight": 433,
+              "weightDiff": 3,
               "pos": null,
               "jockey": "丸野勝",
               "sire": "ダノンキングリー",
@@ -4833,22 +5483,22 @@
             },
             {
               "hn": 9,
-              "pop": 5,
-              "odds": 28.6,
-              "weight": null,
+              "pop": 4,
+              "odds": 6.7,
+              "weight": 425,
               "weightDiff": null,
               "pos": null,
-              "jockey": "28.6",
+              "jockey": "6.7",
               "sire": "マインドユアビスケッツ",
               "broodmareSire": "ゼンノロブロイ",
               "trainer": "服部功"
             },
             {
               "hn": 10,
-              "pop": 8,
-              "odds": 50.6,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 87.7,
+              "weight": 439,
+              "weightDiff": 2,
               "pos": null,
               "jockey": "木之葵",
               "sire": "エピカリス",
@@ -4857,12 +5507,12 @@
             },
             {
               "hn": 11,
-              "pop": 10,
-              "odds": 109.6,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 63.7,
+              "weight": 435,
+              "weightDiff": -2,
               "pos": null,
-              "jockey": "109.6",
+              "jockey": "63.7",
               "sire": "フィエールマン",
               "broodmareSire": "エンパイアメーカー",
               "trainer": "植松則"
@@ -4872,18 +5522,48 @@
           "weather": "晴",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "1,130円",
+                "payout": 7
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "230円",
+                "payout": 4
+              },
+              {
+                "horses": "280円",
+                "payout": 6
+              },
+              {
+                "horses": "210円",
+                "payout": 3
+              },
+              {
+                "horses": "4,310円",
+                "payout": 17
+              },
+              {
+                "horses": "3,560円",
+                "payout": 18
+              }
+            ]
+          }
         },
         {
           "raceNo": 9,
           "entries": [
             {
               "hn": 1,
-              "pop": 3,
-              "odds": 6.4,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 1,
+              "odds": 2.3,
+              "weight": 460,
+              "weightDiff": -2,
+              "pos": 1,
               "jockey": "塚本征",
               "sire": "ロードカナロア",
               "broodmareSire": "ダンスインザダーク",
@@ -4892,10 +5572,10 @@
             {
               "hn": 2,
               "pop": 2,
-              "odds": 5.9,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "odds": 2.4,
+              "weight": 457,
+              "weightDiff": -4,
+              "pos": 2,
               "jockey": "加藤聡",
               "sire": "フィレンツェファイア",
               "broodmareSire": "キングカメハメハ",
@@ -4903,10 +5583,10 @@
             },
             {
               "hn": 3,
-              "pop": 4,
-              "odds": 12.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 71.4,
+              "weight": 467,
+              "weightDiff": -4,
               "pos": null,
               "jockey": "丸野勝",
               "sire": "ゴールドシップ",
@@ -4915,10 +5595,10 @@
             },
             {
               "hn": 4,
-              "pop": 7,
-              "odds": 23.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 101.9,
+              "weight": 458,
+              "weightDiff": -7,
               "pos": null,
               "jockey": "村上弘",
               "sire": "エピファネイア",
@@ -4927,10 +5607,10 @@
             },
             {
               "hn": 5,
-              "pop": 10,
-              "odds": 39.4,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 157.5,
+              "weight": 437,
+              "weightDiff": -1,
               "pos": null,
               "jockey": "大畑雅",
               "sire": "サトノダイヤモンド",
@@ -4940,21 +5620,21 @@
             {
               "hn": 6,
               "pop": 5,
-              "odds": 16.2,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 38.8,
+              "weight": 415,
+              "weightDiff": -2,
               "pos": null,
-              "jockey": "16.2",
+              "jockey": "38.8",
               "sire": "ファインニードル",
               "broodmareSire": "ハービンジャー",
               "trainer": "戸部尚"
             },
             {
               "hn": 7,
-              "pop": 9,
-              "odds": 31.8,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 60.2,
+              "weight": 459,
+              "weightDiff": -5,
               "pos": null,
               "jockey": "丹羽克",
               "sire": "キズナ",
@@ -4963,22 +5643,22 @@
             },
             {
               "hn": 8,
-              "pop": 11,
-              "odds": 55.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 204.0,
+              "weight": 448,
+              "weightDiff": -3,
               "pos": null,
-              "jockey": "55.2",
+              "jockey": "204.0",
               "sire": "リアルインパクト",
               "broodmareSire": "Forest Camp",
               "trainer": "伊藤己"
             },
             {
               "hn": 9,
-              "pop": 8,
-              "odds": 28.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 12,
+              "odds": 219.8,
+              "weight": 487,
+              "weightDiff": -1,
               "pos": null,
               "jockey": "尾崎章",
               "sire": "カリフォルニアクローム",
@@ -4987,22 +5667,22 @@
             },
             {
               "hn": 10,
-              "pop": 5,
-              "odds": 16.2,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "16.2",
+              "pop": 4,
+              "odds": 21.5,
+              "weight": 517,
+              "weightDiff": 1,
+              "pos": 3,
+              "jockey": "21.5",
               "sire": "ヤマカツエース",
               "broodmareSire": "ウォーエンブレム",
               "trainer": "錦見勇"
             },
             {
               "hn": 11,
-              "pop": 12,
-              "odds": 59.1,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 11,
+              "odds": 210.1,
+              "weight": 467,
+              "weightDiff": -3,
               "pos": null,
               "jockey": "阪野学",
               "sire": "サトノアラジン",
@@ -5011,12 +5691,12 @@
             },
             {
               "hn": 12,
-              "pop": 1,
-              "odds": 1.8,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 3,
+              "odds": 3.6,
+              "weight": 425,
+              "weightDiff": -3,
               "pos": null,
-              "jockey": "1.8",
+              "jockey": "3.6",
               "sire": "ミスチヴィアスアレックス",
               "broodmareSire": "カンパニー",
               "trainer": "竹下太"
@@ -5026,7 +5706,37 @@
           "weather": "晴",
           "distance": 1500,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "230円",
+                "payout": 1
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "110円",
+                "payout": 2
+              },
+              {
+                "horses": "110円",
+                "payout": 1
+              },
+              {
+                "horses": "150円",
+                "payout": 4
+              },
+              {
+                "horses": "270円",
+                "payout": 1
+              },
+              {
+                "horses": "230円",
+                "payout": 1
+              }
+            ]
+          }
         },
         {
           "raceNo": 10,
@@ -5034,10 +5744,10 @@
             {
               "hn": 1,
               "pop": 1,
-              "odds": 1.7,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "odds": 2.0,
+              "weight": 471,
+              "weightDiff": 1,
+              "pos": 1,
               "jockey": "加藤聡",
               "sire": "ブリックスアンドモルタル",
               "broodmareSire": "ワークフォース",
@@ -5045,10 +5755,10 @@
             },
             {
               "hn": 2,
-              "pop": 6,
-              "odds": 21.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 19.4,
+              "weight": 489,
+              "weightDiff": -1,
               "pos": null,
               "jockey": "丸野勝",
               "sire": "サトノアラジン",
@@ -5057,10 +5767,10 @@
             },
             {
               "hn": 3,
-              "pop": 12,
-              "odds": 55.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 11,
+              "odds": 315.6,
+              "weight": 485,
+              "weightDiff": -9,
               "pos": null,
               "jockey": "村上弘",
               "sire": "ダノンバラード",
@@ -5070,8 +5780,8 @@
             {
               "hn": 4,
               "pop": 6,
-              "odds": 21.2,
-              "weight": null,
+              "odds": 14.3,
+              "weight": 510,
               "weightDiff": null,
               "pos": null,
               "jockey": "木之葵",
@@ -5081,10 +5791,10 @@
             },
             {
               "hn": 5,
-              "pop": 4,
-              "odds": 17.8,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 14.1,
+              "weight": 547,
+              "weightDiff": -8,
               "pos": null,
               "jockey": "細川智",
               "sire": "ドレフォン",
@@ -5093,20 +5803,20 @@
             },
             {
               "hn": 6,
-              "pop": 5,
-              "odds": 18.4,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 10.1,
+              "weight": 472,
+              "weightDiff": 5,
               "pos": null,
-              "jockey": "18.4",
+              "jockey": "10.1",
               "sire": "ゴールドドリーム",
               "broodmareSire": "スマートボーイ",
               "trainer": "原口次"
             },
             {
               "hn": 7,
-              "pop": 11,
-              "odds": 46.0,
+              "pop": null,
+              "odds": null,
               "weight": null,
               "weightDiff": null,
               "pos": null,
@@ -5118,21 +5828,21 @@
             {
               "hn": 8,
               "pop": 9,
-              "odds": 22.0,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 23.5,
+              "weight": 492,
+              "weightDiff": 5,
               "pos": null,
-              "jockey": "22.0",
+              "jockey": "23.5",
               "sire": "ヘンリーバローズ",
               "broodmareSire": "ルーラーシップ",
               "trainer": "櫻井今"
             },
             {
               "hn": 9,
-              "pop": 6,
-              "odds": 21.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 102.7,
+              "weight": 440,
+              "weightDiff": -13,
               "pos": null,
               "jockey": "小笠羚",
               "sire": "イスラボニータ",
@@ -5141,23 +5851,23 @@
             },
             {
               "hn": 10,
-              "pop": 2,
-              "odds": 5.8,
-              "weight": null,
+              "pop": 8,
+              "odds": 20.5,
+              "weight": 542,
               "weightDiff": null,
-              "pos": null,
-              "jockey": "5.8",
+              "pos": 3,
+              "jockey": "20.5",
               "sire": "クリエイター２",
               "broodmareSire": "ウインラディウス",
               "trainer": "錦見勇"
             },
             {
               "hn": 11,
-              "pop": 10,
-              "odds": 27.6,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 3,
+              "odds": 7.3,
+              "weight": 523,
+              "weightDiff": -5,
+              "pos": 2,
               "jockey": "今井貴",
               "sire": "ニューイヤーズデイ",
               "broodmareSire": "More Than Ready",
@@ -5165,12 +5875,12 @@
             },
             {
               "hn": 12,
-              "pop": 3,
-              "odds": 6.8,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 2,
+              "odds": 4.3,
+              "weight": 465,
+              "weightDiff": 13,
               "pos": null,
-              "jockey": "6.8",
+              "jockey": "4.3",
               "sire": "ルーラーシップ",
               "broodmareSire": "ハーツクライ",
               "trainer": "原口次"
@@ -5180,17 +5890,47 @@
           "weather": "晴",
           "distance": 1700,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "200円",
+                "payout": 1
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "120円",
+                "payout": 1
+              },
+              {
+                "horses": "200円",
+                "payout": 3
+              },
+              {
+                "horses": "450円",
+                "payout": 9
+              },
+              {
+                "horses": "360円",
+                "payout": 1
+              },
+              {
+                "horses": "1,100円",
+                "payout": 3
+              }
+            ]
+          }
         },
         {
           "raceNo": 11,
           "entries": [
             {
               "hn": 1,
-              "pop": 9,
-              "odds": 28.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 100.2,
+              "weight": 459,
+              "weightDiff": -6,
               "pos": null,
               "jockey": "細川智",
               "sire": "ビーチパトロール",
@@ -5199,10 +5939,10 @@
             },
             {
               "hn": 2,
-              "pop": 10,
-              "odds": 31.3,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 12,
+              "odds": 307.5,
+              "weight": 456,
+              "weightDiff": -1,
               "pos": null,
               "jockey": "小笠羚",
               "sire": "サトノダイヤモンド",
@@ -5211,10 +5951,10 @@
             },
             {
               "hn": 3,
-              "pop": 7,
-              "odds": 26.8,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 11,
+              "odds": 215.3,
+              "weight": 449,
+              "weightDiff": 2,
               "pos": null,
               "jockey": "木之葵",
               "sire": "ルヴァンスレーヴ",
@@ -5224,9 +5964,9 @@
             {
               "hn": 4,
               "pop": 8,
-              "odds": 27.5,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 41.0,
+              "weight": 480,
+              "weightDiff": -3,
               "pos": null,
               "jockey": "大畑慧",
               "sire": "マインドユアビスケッツ",
@@ -5235,11 +5975,11 @@
             },
             {
               "hn": 5,
-              "pop": 3,
-              "odds": 5.4,
-              "weight": null,
+              "pop": 4,
+              "odds": 6.1,
+              "weight": 436,
               "weightDiff": null,
-              "pos": null,
+              "pos": 2,
               "jockey": "近藤颯",
               "sire": "サトノダイヤモンド",
               "broodmareSire": "ファスリエフ",
@@ -5247,22 +5987,22 @@
             },
             {
               "hn": 6,
-              "pop": 2,
-              "odds": 5.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 3,
+              "odds": 4.7,
+              "weight": 477,
+              "weightDiff": 17,
               "pos": null,
-              "jockey": "5.2",
+              "jockey": "4.7",
               "sire": "モーリス",
               "broodmareSire": "シンボリクリスエス",
               "trainer": "安部幸"
             },
             {
               "hn": 7,
-              "pop": 11,
-              "odds": 34.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 34.5,
+              "weight": 483,
+              "weightDiff": -4,
               "pos": null,
               "jockey": "今井貴",
               "sire": "ロゴタイプ",
@@ -5271,22 +6011,22 @@
             },
             {
               "hn": 8,
-              "pop": 6,
-              "odds": 8.3,
-              "weight": null,
+              "pop": 5,
+              "odds": 9.0,
+              "weight": 419,
               "weightDiff": null,
               "pos": null,
-              "jockey": "8.3",
+              "jockey": "9.0",
               "sire": "レインボーライン",
               "broodmareSire": "コマンダーインチーフ",
               "trainer": "沖田明"
             },
             {
               "hn": 9,
-              "pop": 11,
-              "odds": 34.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 44.4,
+              "weight": 509,
+              "weightDiff": 1,
               "pos": null,
               "jockey": "丹羽克",
               "sire": "マクフィ",
@@ -5296,21 +6036,21 @@
             {
               "hn": 10,
               "pop": 1,
-              "odds": 3.9,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "3.9",
+              "odds": 2.7,
+              "weight": 475,
+              "weightDiff": 5,
+              "pos": 3,
+              "jockey": "2.7",
               "sire": "オルフェーヴル",
               "broodmareSire": "ルーラーシップ",
               "trainer": "宮下瞳"
             },
             {
               "hn": 11,
-              "pop": 5,
-              "odds": 7.7,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 17.7,
+              "weight": 524,
+              "weightDiff": -2,
               "pos": null,
               "jockey": "大畑雅",
               "sire": "ホッコータルマエ",
@@ -5319,12 +6059,12 @@
             },
             {
               "hn": 12,
-              "pop": 4,
-              "odds": 5.6,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "5.6",
+              "pop": 2,
+              "odds": 4.0,
+              "weight": 558,
+              "weightDiff": 1,
+              "pos": 1,
+              "jockey": "4.0",
               "sire": "ミッキーグローリー",
               "broodmareSire": "Authorized",
               "trainer": "宇都英"
@@ -5334,17 +6074,47 @@
           "weather": "晴",
           "distance": 2000,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "400円",
+                "payout": 2
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "140円",
+                "payout": 2
+              },
+              {
+                "horses": "170円",
+                "payout": 4
+              },
+              {
+                "horses": "120円",
+                "payout": 1
+              },
+              {
+                "horses": "630円",
+                "payout": 3
+              },
+              {
+                "horses": "1,390円",
+                "payout": 5
+              }
+            ]
+          }
         },
         {
           "raceNo": 12,
           "entries": [
             {
               "hn": 1,
-              "pop": 11,
-              "odds": 64.1,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 12,
+              "odds": 101.0,
+              "weight": 466,
+              "weightDiff": 1,
               "pos": null,
               "jockey": "加藤聡",
               "sire": "リオンディーズ",
@@ -5353,10 +6123,10 @@
             },
             {
               "hn": 2,
-              "pop": 12,
-              "odds": 128.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 11,
+              "odds": 68.1,
+              "weight": 444,
+              "weightDiff": -3,
               "pos": null,
               "jockey": "近藤颯",
               "sire": "パイロ",
@@ -5365,9 +6135,9 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 2.0,
-              "weight": null,
+              "pop": 2,
+              "odds": 4.9,
+              "weight": 499,
               "weightDiff": null,
               "pos": null,
               "jockey": "大畑慧",
@@ -5377,9 +6147,9 @@
             },
             {
               "hn": 4,
-              "pop": 4,
-              "odds": 8.5,
-              "weight": null,
+              "pop": 6,
+              "odds": 11.5,
+              "weight": 440,
               "weightDiff": null,
               "pos": null,
               "jockey": "木之葵",
@@ -5389,9 +6159,9 @@
             },
             {
               "hn": 5,
-              "pop": 2,
-              "odds": 6.0,
-              "weight": null,
+              "pop": 4,
+              "odds": 8.0,
+              "weight": 435,
               "weightDiff": null,
               "pos": null,
               "jockey": "丸山真",
@@ -5401,23 +6171,23 @@
             },
             {
               "hn": 6,
-              "pop": 8,
-              "odds": 20.6,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 24.8,
+              "weight": 455,
+              "weightDiff": 2,
               "pos": null,
-              "jockey": "20.6",
+              "jockey": "24.8",
               "sire": "マジェスティックウォリアー",
               "broodmareSire": "シンボリクリスエス",
               "trainer": "地辺幸"
             },
             {
               "hn": 7,
-              "pop": 9,
-              "odds": 24.6,
-              "weight": null,
+              "pop": 7,
+              "odds": 12.1,
+              "weight": 451,
               "weightDiff": null,
-              "pos": null,
+              "pos": 2,
               "jockey": "柿原翔",
               "sire": "ストロングリターン",
               "broodmareSire": "ハービンジャー",
@@ -5425,12 +6195,12 @@
             },
             {
               "hn": 8,
-              "pop": 7,
-              "odds": 19.4,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 9.1,
+              "weight": 422,
+              "weightDiff": -4,
               "pos": null,
-              "jockey": "19.4",
+              "jockey": "9.1",
               "sire": "イスラボニータ",
               "broodmareSire": "クロフネ",
               "trainer": "戸部尚"
@@ -5438,10 +6208,10 @@
             {
               "hn": 9,
               "pop": 3,
-              "odds": 7.4,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "odds": 5.0,
+              "weight": 504,
+              "weightDiff": -3,
+              "pos": 3,
               "jockey": "塚本征",
               "sire": "マテラスカイ",
               "broodmareSire": "ドゥラメンテ",
@@ -5449,22 +6219,22 @@
             },
             {
               "hn": 10,
-              "pop": 6,
-              "odds": 16.0,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "16.0",
+              "pop": 1,
+              "odds": 3.7,
+              "weight": 451,
+              "weightDiff": -4,
+              "pos": 1,
+              "jockey": "3.7",
               "sire": "ウインブライト",
               "broodmareSire": "キャプテントゥーレ",
               "trainer": "坂口義"
             },
             {
               "hn": 11,
-              "pop": 10,
-              "odds": 27.8,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 12.2,
+              "weight": 479,
+              "weightDiff": -8,
               "pos": null,
               "jockey": "今井貴",
               "sire": "モーリス",
@@ -5473,12 +6243,12 @@
             },
             {
               "hn": 12,
-              "pop": 5,
-              "odds": 12.8,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 33.4,
+              "weight": 417,
+              "weightDiff": -2,
               "pos": null,
-              "jockey": "12.8",
+              "jockey": "33.4",
               "sire": "ビーチパトロール",
               "broodmareSire": "ステイゴールド",
               "trainer": "錦見勇"
@@ -5488,7 +6258,37 @@
           "weather": "晴",
           "distance": 1500,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "370円",
+                "payout": 1
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "180円",
+                "payout": 1
+              },
+              {
+                "horses": "290円",
+                "payout": 7
+              },
+              {
+                "horses": "200円",
+                "payout": 3
+              },
+              {
+                "horses": "590円",
+                "payout": 2
+              },
+              {
+                "horses": "1,480円",
+                "payout": 4
+              }
+            ]
+          }
         }
       ]
     },
@@ -5648,7 +6448,7 @@
           "weather": "晴",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00",
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
           "payouts": {
             "単勝": [
               {
@@ -5831,7 +6631,7 @@
           "weather": "晴",
           "distance": 1230,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00",
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
           "payouts": {
             "単勝": [
               {
@@ -6015,7 +6815,7 @@
           "weather": "晴",
           "distance": 1230,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00",
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
           "payouts": {
             "単勝": [
               {
@@ -6199,7 +6999,7 @@
           "weather": "晴",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00",
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
           "payouts": {
             "単勝": [
               {
@@ -6383,7 +7183,7 @@
           "weather": "晴",
           "distance": 1230,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00",
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
           "payouts": {
             "単勝": [
               {
@@ -6567,7 +7367,7 @@
           "weather": "晴",
           "distance": 820,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00",
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
           "payouts": {
             "単勝": [
               {
@@ -6604,8 +7404,8 @@
           "entries": [
             {
               "hn": 1,
-              "pop": 3,
-              "odds": 6.3,
+              "pop": 4,
+              "odds": 16.5,
               "weight": 501,
               "weightDiff": 5,
               "pos": null,
@@ -6616,8 +7416,8 @@
             },
             {
               "hn": 2,
-              "pop": 4,
-              "odds": 8.4,
+              "pop": 3,
+              "odds": 9.3,
               "weight": 430,
               "weightDiff": 4,
               "pos": null,
@@ -6628,8 +7428,8 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 2.8,
+              "pop": 2,
+              "odds": 2.1,
               "weight": 459,
               "weightDiff": 3,
               "pos": null,
@@ -6640,8 +7440,8 @@
             },
             {
               "hn": 4,
-              "pop": 10,
-              "odds": 60.2,
+              "pop": 11,
+              "odds": 183.6,
               "weight": 507,
               "weightDiff": 14,
               "pos": null,
@@ -6653,7 +7453,7 @@
             {
               "hn": 5,
               "pop": 9,
-              "odds": 47.8,
+              "odds": 136.0,
               "weight": 497,
               "weightDiff": 8,
               "pos": null,
@@ -6665,11 +7465,11 @@
             {
               "hn": 6,
               "pop": 5,
-              "odds": 9.9,
+              "odds": 16.7,
               "weight": 491,
               "weightDiff": 1,
-              "pos": null,
-              "jockey": "9.9",
+              "pos": 2,
+              "jockey": "16.7",
               "sire": "メイショウボーラー",
               "broodmareSire": "サンデーサイレンス",
               "trainer": "雑賀伸"
@@ -6677,7 +7477,7 @@
             {
               "hn": 7,
               "pop": 7,
-              "odds": 20.4,
+              "odds": 91.1,
               "weight": 446,
               "weightDiff": -1,
               "pos": null,
@@ -6688,12 +7488,12 @@
             },
             {
               "hn": 8,
-              "pop": 2,
-              "odds": 3.6,
+              "pop": 1,
+              "odds": 2.1,
               "weight": 445,
               "weightDiff": 2,
-              "pos": null,
-              "jockey": "3.6",
+              "pos": 1,
+              "jockey": "2.1",
               "sire": "ルヴァンスレーヴ",
               "broodmareSire": "キングカメハメハ",
               "trainer": "長倉功"
@@ -6701,7 +7501,7 @@
             {
               "hn": 9,
               "pop": 8,
-              "odds": 35.8,
+              "odds": 126.6,
               "weight": 456,
               "weightDiff": 11,
               "pos": null,
@@ -6712,20 +7512,20 @@
             },
             {
               "hn": 10,
-              "pop": 11,
-              "odds": 61.4,
+              "pop": 12,
+              "odds": 223.4,
               "weight": 449,
               "weightDiff": 8,
               "pos": null,
-              "jockey": "61.4",
+              "jockey": "223.4",
               "sire": "シュヴァルグラン",
               "broodmareSire": "キンシャサノキセキ",
               "trainer": "尾原強"
             },
             {
               "hn": 11,
-              "pop": 12,
-              "odds": 73.4,
+              "pop": 10,
+              "odds": 161.9,
               "weight": 434,
               "weightDiff": null,
               "pos": null,
@@ -6737,11 +7537,11 @@
             {
               "hn": 12,
               "pop": 6,
-              "odds": 10.1,
+              "odds": 19.4,
               "weight": 473,
               "weightDiff": 1,
-              "pos": null,
-              "jockey": "10.1",
+              "pos": 3,
+              "jockey": "19.4",
               "sire": "グレーターロンドン",
               "broodmareSire": "マツリダゴッホ",
               "trainer": "松平幸"
@@ -6751,17 +7551,47 @@
           "weather": "晴",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "210円",
+                "payout": 1
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "130円",
+                "payout": 2
+              },
+              {
+                "horses": "220円",
+                "payout": 4
+              },
+              {
+                "horses": "240円",
+                "payout": 5
+              },
+              {
+                "horses": "1,480円",
+                "payout": 6
+              },
+              {
+                "horses": "1,270円",
+                "payout": 5
+              }
+            ]
+          }
         },
         {
           "raceNo": 8,
           "entries": [
             {
               "hn": 1,
-              "pop": 9,
-              "odds": 24.9,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 139.4,
+              "weight": 454,
+              "weightDiff": 7,
               "pos": null,
               "jockey": "佐々世",
               "sire": "ゴールドドリーム",
@@ -6770,10 +7600,10 @@
             },
             {
               "hn": 2,
-              "pop": 6,
-              "odds": 13.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 15.2,
+              "weight": 484,
+              "weightDiff": -6,
               "pos": null,
               "jockey": "田野豊",
               "sire": "エピファネイア",
@@ -6782,10 +7612,10 @@
             },
             {
               "hn": 3,
-              "pop": 10,
-              "odds": 67.1,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 11,
+              "odds": 158.2,
+              "weight": 470,
+              "weightDiff": 3,
               "pos": null,
               "jockey": "土方颯",
               "sire": "ジャスタウェイ",
@@ -6795,9 +7625,9 @@
             {
               "hn": 4,
               "pop": 4,
-              "odds": 9.2,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 7.1,
+              "weight": 515,
+              "weightDiff": -5,
               "pos": null,
               "jockey": "下原理",
               "sire": "サトノダイヤモンド",
@@ -6806,10 +7636,10 @@
             },
             {
               "hn": 5,
-              "pop": 11,
-              "odds": 74.8,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 73.9,
+              "weight": 513,
+              "weightDiff": 1,
               "pos": null,
               "jockey": "竹村達",
               "sire": "イスラボニータ",
@@ -6818,22 +7648,22 @@
             },
             {
               "hn": 6,
-              "pop": 7,
-              "odds": 14.8,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "14.8",
+              "pop": 8,
+              "odds": 25.0,
+              "weight": 521,
+              "weightDiff": 4,
+              "pos": 3,
+              "jockey": "25.0",
               "sire": "レッドファルクス",
               "broodmareSire": "オルフェーヴル",
               "trainer": "石橋満"
             },
             {
               "hn": 7,
-              "pop": 3,
-              "odds": 6.7,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 8.8,
+              "weight": 457,
+              "weightDiff": -4,
               "pos": null,
               "jockey": "高橋洸",
               "sire": "クリソベリル",
@@ -6842,22 +7672,22 @@
             },
             {
               "hn": 8,
-              "pop": 1,
-              "odds": 2.7,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "2.7",
+              "pop": 3,
+              "odds": 6.7,
+              "weight": 509,
+              "weightDiff": 10,
+              "pos": 1,
+              "jockey": "6.7",
               "sire": "サンダースノー",
               "broodmareSire": "マンハッタンカフェ",
               "trainer": "木村健"
             },
             {
               "hn": 9,
-              "pop": 2,
-              "odds": 3.9,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 1,
+              "odds": 3.1,
+              "weight": 454,
+              "weightDiff": 1,
               "pos": null,
               "jockey": "吉村智",
               "sire": "ドレフォン",
@@ -6866,22 +7696,22 @@
             },
             {
               "hn": 10,
-              "pop": 5,
-              "odds": 9.6,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "9.6",
+              "pop": 2,
+              "odds": 3.1,
+              "weight": 495,
+              "weightDiff": 26,
+              "pos": 2,
+              "jockey": "3.1",
               "sire": "サトノアラジン",
               "broodmareSire": "ブライアンズタイム",
               "trainer": "永島太"
             },
             {
               "hn": 11,
-              "pop": 8,
-              "odds": 22.6,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 13.3,
+              "weight": 517,
+              "weightDiff": 23,
               "pos": null,
               "jockey": "山本咲",
               "sire": "ロードカナロア",
@@ -6891,11 +7721,11 @@
             {
               "hn": 12,
               "pop": 12,
-              "odds": 77.8,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 378.7,
+              "weight": 448,
+              "weightDiff": 1,
               "pos": null,
-              "jockey": "77.8",
+              "jockey": "378.7",
               "sire": "ラブリーデイ",
               "broodmareSire": "ディープインパクト",
               "trainer": "南弘樹"
@@ -6905,17 +7735,47 @@
           "weather": "晴",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "670円",
+                "payout": 3
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "300円",
+                "payout": 6
+              },
+              {
+                "horses": "170円",
+                "payout": 2
+              },
+              {
+                "horses": "420円",
+                "payout": 7
+              },
+              {
+                "horses": "280円",
+                "payout": 1
+              },
+              {
+                "horses": "1,000円",
+                "payout": 3
+              }
+            ]
+          }
         },
         {
           "raceNo": 9,
           "entries": [
             {
               "hn": 1,
-              "pop": 1,
-              "odds": 1.7,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 3,
+              "odds": 5.2,
+              "weight": 491,
+              "weightDiff": 1,
               "pos": null,
               "jockey": "下原理",
               "sire": "マジェスティックウォリアー",
@@ -6924,10 +7784,10 @@
             },
             {
               "hn": 2,
-              "pop": 5,
-              "odds": 16.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 6.7,
+              "weight": 447,
+              "weightDiff": -7,
               "pos": null,
               "jockey": "吉村智",
               "sire": "インカンテーション",
@@ -6936,11 +7796,11 @@
             },
             {
               "hn": 3,
-              "pop": 4,
-              "odds": 9.4,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 1,
+              "odds": 2.8,
+              "weight": 457,
+              "weightDiff": -1,
+              "pos": 1,
               "jockey": "廣瀬航",
               "sire": "チュウワウィザード",
               "broodmareSire": "Pure Prize",
@@ -6948,10 +7808,10 @@
             },
             {
               "hn": 4,
-              "pop": 10,
-              "odds": 40.7,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 26.0,
+              "weight": 520,
+              "weightDiff": -4,
               "pos": null,
               "jockey": "長尾翼",
               "sire": "エイシンヒカリ",
@@ -6960,11 +7820,11 @@
             },
             {
               "hn": 5,
-              "pop": 6,
-              "odds": 29.8,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 9,
+              "odds": 39.7,
+              "weight": 466,
+              "weightDiff": -5,
+              "pos": 2,
               "jockey": "永井孝",
               "sire": "インティ",
               "broodmareSire": "クロフネ",
@@ -6972,12 +7832,12 @@
             },
             {
               "hn": 6,
-              "pop": 7,
-              "odds": 32.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 9.0,
+              "weight": 476,
+              "weightDiff": 2,
               "pos": null,
-              "jockey": "32.5",
+              "jockey": "9.0",
               "sire": "チュウワウィザード",
               "broodmareSire": "ブライアンズタイム",
               "trainer": "長南和"
@@ -6985,9 +7845,9 @@
             {
               "hn": 7,
               "pop": 2,
-              "odds": 5.0,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 4.2,
+              "weight": 540,
+              "weightDiff": -5,
               "pos": null,
               "jockey": "杉浦健",
               "sire": "モズアスコット",
@@ -6996,22 +7856,22 @@
             },
             {
               "hn": 8,
-              "pop": 11,
-              "odds": 54.2,
-              "weight": null,
+              "pop": 12,
+              "odds": 154.3,
+              "weight": 448,
               "weightDiff": null,
               "pos": null,
-              "jockey": "54.2",
+              "jockey": "154.3",
               "sire": "エポカドーロ",
               "broodmareSire": "コパノリッキー",
               "trainer": "長南和"
             },
             {
               "hn": 9,
-              "pop": 9,
-              "odds": 37.8,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 21.3,
+              "weight": 453,
+              "weightDiff": 3,
               "pos": null,
               "jockey": "山本太",
               "sire": "Maximum Security",
@@ -7020,23 +7880,23 @@
             },
             {
               "hn": 10,
-              "pop": 3,
-              "odds": 7.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 13.9,
+              "weight": 469,
+              "weightDiff": 2,
               "pos": null,
-              "jockey": "7.0",
+              "jockey": "13.9",
               "sire": "ミスターメロディ",
               "broodmareSire": "ロードカナロア",
               "trainer": "小牧毅"
             },
             {
               "hn": 11,
-              "pop": 8,
-              "odds": 37.1,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 10,
+              "odds": 56.4,
+              "weight": 428,
+              "weightDiff": -1,
+              "pos": 3,
               "jockey": "井上幹",
               "sire": "ゴールドドリーム",
               "broodmareSire": "ロージズインメイ",
@@ -7045,11 +7905,11 @@
             {
               "hn": 12,
               "pop": 11,
-              "odds": 54.2,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 143.2,
+              "weight": 431,
+              "weightDiff": -2,
               "pos": null,
-              "jockey": "54.2",
+              "jockey": "143.2",
               "sire": "インカンテーション",
               "broodmareSire": "タニノギムレット",
               "trainer": "山口浩"
@@ -7059,17 +7919,47 @@
           "weather": "晴",
           "distance": 1400,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "280円",
+                "payout": 1
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "150円",
+                "payout": 1
+              },
+              {
+                "horses": "790円",
+                "payout": 9
+              },
+              {
+                "horses": "820円",
+                "payout": 10
+              },
+              {
+                "horses": "1,160円",
+                "payout": 5
+              },
+              {
+                "horses": "6,760円",
+                "payout": 20
+              }
+            ]
+          }
         },
         {
           "raceNo": 10,
           "entries": [
             {
               "hn": 1,
-              "pop": 7,
-              "odds": 16.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 16.9,
+              "weight": 535,
+              "weightDiff": 6,
               "pos": null,
               "jockey": "川原正",
               "sire": "サウスヴィグラス",
@@ -7078,10 +7968,10 @@
             },
             {
               "hn": 2,
-              "pop": 11,
-              "odds": 53.4,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 87.2,
+              "weight": 453,
+              "weightDiff": -4,
               "pos": null,
               "jockey": "土方颯",
               "sire": "ベストウォーリア",
@@ -7090,9 +7980,9 @@
             },
             {
               "hn": 3,
-              "pop": 1,
-              "odds": 3.9,
-              "weight": null,
+              "pop": 3,
+              "odds": 3.5,
+              "weight": 479,
               "weightDiff": null,
               "pos": null,
               "jockey": "佐々世",
@@ -7103,9 +7993,9 @@
             {
               "hn": 4,
               "pop": 10,
-              "odds": 47.2,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 256.0,
+              "weight": 478,
+              "weightDiff": -12,
               "pos": null,
               "jockey": "小谷周",
               "sire": "ロゴタイプ",
@@ -7114,10 +8004,10 @@
             },
             {
               "hn": 5,
-              "pop": 2,
-              "odds": 5.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 5,
+              "odds": 14.4,
+              "weight": 462,
+              "weightDiff": 1,
               "pos": null,
               "jockey": "笹田知",
               "sire": "モーニン",
@@ -7126,22 +8016,22 @@
             },
             {
               "hn": 6,
-              "pop": 8,
-              "odds": 30.8,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 9,
+              "odds": 137.6,
+              "weight": 538,
+              "weightDiff": -5,
               "pos": null,
-              "jockey": "30.8",
+              "jockey": "137.6",
               "sire": "ドレフォン",
               "broodmareSire": "ゼンノロブロイ",
               "trainer": "岡田利"
             },
             {
               "hn": 7,
-              "pop": 6,
-              "odds": 10.1,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 7,
+              "odds": 38.1,
+              "weight": 454,
+              "weightDiff": 1,
               "pos": null,
               "jockey": "下原理",
               "sire": "ヘンリーバローズ",
@@ -7150,21 +8040,21 @@
             },
             {
               "hn": 8,
-              "pop": 5,
-              "odds": 6.1,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "6.1",
+              "pop": 1,
+              "odds": 3.4,
+              "weight": 530,
+              "weightDiff": -1,
+              "pos": 1,
+              "jockey": "3.4",
               "sire": "ニシケンモノノフ",
               "broodmareSire": "ダンカーク",
               "trainer": "土屋洋"
             },
             {
               "hn": 9,
-              "pop": 9,
-              "odds": 37.3,
-              "weight": null,
+              "pop": 11,
+              "odds": 385.9,
+              "weight": 488,
               "weightDiff": null,
               "pos": null,
               "jockey": "杉浦健",
@@ -7175,22 +8065,22 @@
             {
               "hn": 10,
               "pop": 4,
-              "odds": 5.4,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
-              "jockey": "5.4",
+              "odds": 4.4,
+              "weight": 470,
+              "weightDiff": 10,
+              "pos": 2,
+              "jockey": "4.4",
               "sire": "シニスターミニスター",
               "broodmareSire": "ロックオブジブラルタル",
               "trainer": "永島太"
             },
             {
               "hn": 11,
-              "pop": 3,
-              "odds": 5.1,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 2,
+              "odds": 3.5,
+              "weight": 490,
+              "weightDiff": -3,
+              "pos": 3,
               "jockey": "山本咲",
               "sire": "マジェスティックウォリアー",
               "broodmareSire": "サウスヴィグラス",
@@ -7212,17 +8102,47 @@
           "weather": "晴",
           "distance": 820,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "340円",
+                "payout": 1
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "140円",
+                "payout": 1
+              },
+              {
+                "horses": "140円",
+                "payout": 4
+              },
+              {
+                "horses": "140円",
+                "payout": 3
+              },
+              {
+                "horses": "710円",
+                "payout": 4
+              },
+              {
+                "horses": "690円",
+                "payout": 2
+              }
+            ]
+          }
         },
         {
           "raceNo": 11,
           "entries": [
             {
               "hn": 1,
-              "pop": 2,
-              "odds": 4.7,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 3,
+              "odds": 3.8,
+              "weight": 497,
+              "weightDiff": 6,
               "pos": null,
               "jockey": "望月洵",
               "sire": "ヴィットリオドーロ",
@@ -7232,10 +8152,10 @@
             {
               "hn": 2,
               "pop": 1,
-              "odds": 1.9,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "odds": 2.2,
+              "weight": 518,
+              "weightDiff": -3,
+              "pos": 3,
               "jockey": "吉村智",
               "sire": "ルヴァンスレーヴ",
               "broodmareSire": "ロードカナロア",
@@ -7243,11 +8163,11 @@
             },
             {
               "hn": 3,
-              "pop": 8,
-              "odds": 29.5,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 5,
+              "odds": 27.1,
+              "weight": 500,
+              "weightDiff": 15,
+              "pos": 2,
               "jockey": "笹田知",
               "sire": "ロードカナロア",
               "broodmareSire": "スペシャルウィーク",
@@ -7256,9 +8176,9 @@
             {
               "hn": 4,
               "pop": 7,
-              "odds": 23.6,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 40.8,
+              "weight": 482,
+              "weightDiff": -7,
               "pos": null,
               "jockey": "大山真",
               "sire": "タイセイレジェンド",
@@ -7267,10 +8187,10 @@
             },
             {
               "hn": 5,
-              "pop": 5,
-              "odds": 8.5,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 8.2,
+              "weight": 543,
+              "weightDiff": 5,
               "pos": null,
               "jockey": "廣瀬航",
               "sire": "ヘニーヒューズ",
@@ -7279,11 +8199,11 @@
             },
             {
               "hn": 6,
-              "pop": 3,
-              "odds": 6.5,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 2,
+              "odds": 3.1,
+              "weight": 517,
+              "weightDiff": -4,
+              "pos": 1,
               "jockey": "山本咲",
               "sire": "マクフィ",
               "broodmareSire": "ディープスカイ",
@@ -7291,10 +8211,10 @@
             },
             {
               "hn": 7,
-              "pop": 4,
-              "odds": 8.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 45.8,
+              "weight": 489,
+              "weightDiff": -3,
               "pos": null,
               "jockey": "田野豊",
               "sire": "トゥザグローリー",
@@ -7304,9 +8224,9 @@
             {
               "hn": 8,
               "pop": 6,
-              "odds": 15.6,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 32.5,
+              "weight": 497,
+              "weightDiff": 14,
               "pos": null,
               "jockey": "下原理",
               "sire": "ハーツクライ",
@@ -7318,17 +8238,43 @@
           "weather": "晴",
           "distance": 1870,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "310円",
+                "payout": 2
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "130円",
+                "payout": 3
+              },
+              {
+                "horses": "260円",
+                "payout": 5
+              },
+              {
+                "horses": "120円",
+                "payout": 1
+              },
+              {
+                "horses": "2,560円",
+                "payout": 8
+              }
+            ]
+          }
         },
         {
           "raceNo": 12,
           "entries": [
             {
               "hn": 1,
-              "pop": 6,
-              "odds": 11.2,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 8,
+              "odds": 37.0,
+              "weight": 493,
+              "weightDiff": 8,
               "pos": null,
               "jockey": "佐々世",
               "sire": "ゴールドドリーム",
@@ -7337,10 +8283,10 @@
             },
             {
               "hn": 2,
-              "pop": 10,
-              "odds": 20.8,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 11,
+              "odds": 157.9,
+              "weight": 464,
+              "weightDiff": -1,
               "pos": null,
               "jockey": "田野豊",
               "sire": "モーニン",
@@ -7350,9 +8296,9 @@
             {
               "hn": 3,
               "pop": 9,
-              "odds": 19.8,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 42.8,
+              "weight": 451,
+              "weightDiff": -1,
               "pos": null,
               "jockey": "川原正",
               "sire": "ビッグアーサー",
@@ -7361,11 +8307,11 @@
             },
             {
               "hn": 4,
-              "pop": 11,
-              "odds": 25.1,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 7,
+              "odds": 21.1,
+              "weight": 495,
+              "weightDiff": -1,
+              "pos": 3,
               "jockey": "杉浦健",
               "sire": "コパノリッキー",
               "broodmareSire": "ルーラーシップ",
@@ -7373,10 +8319,10 @@
             },
             {
               "hn": 5,
-              "pop": 3,
-              "odds": 6.1,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 4,
+              "odds": 7.7,
+              "weight": 495,
+              "weightDiff": 1,
               "pos": null,
               "jockey": "小谷哲",
               "sire": "ダノンバラード",
@@ -7386,22 +8332,22 @@
             {
               "hn": 6,
               "pop": 12,
-              "odds": 36.6,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 173.5,
+              "weight": 433,
+              "weightDiff": 3,
               "pos": null,
-              "jockey": "36.6",
+              "jockey": "173.5",
               "sire": "ノーブルミッション",
               "broodmareSire": "エンパイアメーカー",
               "trainer": "南弘樹"
             },
             {
               "hn": 7,
-              "pop": 4,
-              "odds": 6.9,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 3,
+              "odds": 6.3,
+              "weight": 495,
+              "weightDiff": 2,
+              "pos": 1,
               "jockey": "廣瀬航",
               "sire": "ヘンリーバローズ",
               "broodmareSire": "エンパイアメーカー",
@@ -7409,23 +8355,23 @@
             },
             {
               "hn": 8,
-              "pop": 5,
-              "odds": 7.1,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 2,
+              "odds": 5.1,
+              "weight": 495,
+              "weightDiff": -2,
               "pos": null,
-              "jockey": "7.1",
+              "jockey": "5.1",
               "sire": "エスポワールシチー",
               "broodmareSire": "ルーラーシップ",
               "trainer": "柏原誠"
             },
             {
               "hn": 9,
-              "pop": 7,
-              "odds": 13.2,
-              "weight": null,
-              "weightDiff": null,
-              "pos": null,
+              "pop": 5,
+              "odds": 8.1,
+              "weight": 484,
+              "weightDiff": -2,
+              "pos": 2,
               "jockey": "吉村智",
               "sire": "キタサンブラック",
               "broodmareSire": "Invincible Spirit",
@@ -7434,21 +8380,21 @@
             {
               "hn": 10,
               "pop": 1,
-              "odds": 4.2,
-              "weight": null,
-              "weightDiff": null,
+              "odds": 2.4,
+              "weight": 405,
+              "weightDiff": -3,
               "pos": null,
-              "jockey": "4.2",
+              "jockey": "2.4",
               "sire": "ロードカナロア",
               "broodmareSire": "ディープインパクト",
               "trainer": "保利幸"
             },
             {
               "hn": 11,
-              "pop": 8,
-              "odds": 17.0,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 10,
+              "odds": 114.1,
+              "weight": 387,
+              "weightDiff": -15,
               "pos": null,
               "jockey": "高橋洸",
               "sire": "ダノンプレミアム",
@@ -7457,12 +8403,12 @@
             },
             {
               "hn": 12,
-              "pop": 2,
-              "odds": 5.6,
-              "weight": null,
-              "weightDiff": null,
+              "pop": 6,
+              "odds": 8.4,
+              "weight": 491,
+              "weightDiff": 1,
               "pos": null,
-              "jockey": "5.6",
+              "jockey": "8.4",
               "sire": "フィエールマン",
               "broodmareSire": "アグネスデジタル",
               "trainer": "盛本信"
@@ -7472,7 +8418,37 @@
           "weather": "晴",
           "distance": 1230,
           "surface": "ダート",
-          "oddsUpdatedAt": "2027-01-02T13:33:43.479220+09:00"
+          "oddsUpdatedAt": "2027-01-02T18:58:01.825935+09:00",
+          "payouts": {
+            "単勝": [
+              {
+                "horses": "630円",
+                "payout": 3
+              }
+            ],
+            "複勝": [
+              {
+                "horses": "200円",
+                "payout": 3
+              },
+              {
+                "horses": "320円",
+                "payout": 6
+              },
+              {
+                "horses": "350円",
+                "payout": 7
+              },
+              {
+                "horses": "240円",
+                "payout": 1
+              },
+              {
+                "horses": "2,600円",
+                "payout": 14
+              }
+            ]
+          }
         }
       ]
     }
